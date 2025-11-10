@@ -1,0 +1,277 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+ESP-NOW Receiver dan Sender Siap!
+=== Data dari Node D ===
+Suhu: 23.00 °C
+Kelembapan: 70.60 %
+Air Quality: 1286
+=======================
+
+=== Data dari Node D ===
+Suhu: 22.90 °C
+Kelembapan: 70.90 %
+Air Quality: 1264
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.00 °C
+Kelembapan: 70.00 %
+Air Quality: 1243
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.00 °C
+Kelembapan: 69.90 %
+Air Quality: 1229
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.00 °C
+Kelembapan: 70.30 %
+Air Quality: 1206
+=======================
+
+=== Data dari Node D ===
+Suhu: 22.90 °C
+Kelembapan: 70.60 %
+Air Quality: 1188
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.00 °C
+Kelembapan: 69.70 %
+Air Quality: 1168
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.00 °C
+Kelembapan: 69.70 %
+Air Quality: 1153
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.00 °C
+Kelembapan: 69.80 %
+Air Quality: 1136
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.00 °C
+Kelembapan: 69.50 %
+Air Quality: 1116
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.10 °C
+Kelembapan: 69.20 %
+Air Quality: 1106
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.10 °C
+Kelembapan: 69.50 %
+Air Quality: 1088
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.10 °C
+Kelembapan: 69.70 %
+Air Quality: 1074
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.10 °C
+Kelembapan: 69.20 %
+Air Quality: 1061
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 68.70 %
+Air Quality: 1040
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 69.00 %
+Air Quality: 1023
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 69.40 %
+Air Quality: 1016
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 68.70 %
+Air Quality: 992
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 68.00 %
+Air Quality: 979
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 68.20 %
+Air Quality: 971
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 68.70 %
+Air Quality: 961
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 67.70 %
+Air Quality: 950
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 67.60 %
+Air Quality: 938
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 67.90 %
+Air Quality: 924
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 68.10 %
+Air Quality: 925
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 67.30 %
+Air Quality: 912
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 67.50 %
+Air Quality: 912
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 67.70 %
+Air Quality: 890
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 68.20 %
+Air Quality: 885
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 67.50 %
+Air Quality: 871
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 67.60 %
+Air Quality: 862
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 67.90 %
+Air Quality: 854
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 68.20 %
+Air Quality: 848
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 67.50 %
+Air Quality: 842
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 67.50 %
+Air Quality: 830
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 67.70 %
+Air Quality: 823
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 68.20 %
+Air Quality: 816
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 67.40 %
+Air Quality: 814
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 67.50 %
+Air Quality: 808
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 67.50 %
+Air Quality: 804
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 67.70 %
+Air Quality: 787
+=======================
+

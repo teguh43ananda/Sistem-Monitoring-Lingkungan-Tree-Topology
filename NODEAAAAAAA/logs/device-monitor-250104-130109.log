@@ -1,0 +1,270 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+ESP-NOW siap menerima data.
+Konfigurasi Firebase selesai.
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 66 66 CE 41 00 00 40 42 7C 01 00 00 B9 05 00 00 00 A9 B6 47 
+Data dari Node C diterima.
+Mengirim data Node C ke Firebase...
+Gagal mengirim data Node C ke Firebase.
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 33 33 D7 41 33 33 45 42 D0 00 00 00 B7 03 00 00 00 52 B6 47 
+Data dari Node B diterima.
+Mengirim data Node B ke Firebase...
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node C ke Firebase...
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 66 66 CE 41 00 00 40 42 A0 01 00 00 BF 05 00 00 80 A9 B6 47 
+Data dari Node C diterima.
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 33 33 D7 41 66 66 44 42 D1 00 00 00 B7 03 00 00 00 52 B6 47 
+Data dari Node B diterima.
+Gagal mengirim data Node C ke Firebase.
+Mengirim data Node B ke Firebase...
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node C ke Firebase...
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 33 33 D7 41 66 66 44 42 D1 00 00 00 B5 03 00 00 00 55 B6 47 
+Data dari Node B diterima.
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 66 66 CE 41 00 00 40 42 A0 01 00 00 BF 05 00 00 00 A8 B6 47 
+Data dari Node C diterima.
+Gagal mengirim data Node C ke Firebase.
+Mengirim data Node B ke Firebase...
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 33 33 D7 41 CD CC 44 42 CF 00 00 00 B5 03 00 00 00 55 B6 47 
+Data dari Node B diterima.
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node C ke Firebase...
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 66 66 CE 41 00 00 40 42 6E 01 00 00 C0 05 00 00 00 A8 B6 47 
+Data dari Node C diterima.
+Gagal mengirim data Node C ke Firebase.
+Mengirim data Node B ke Firebase...
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 33 33 D7 41 CD CC 44 42 CF 00 00 00 BB 03 00 00 80 56 B6 47 
+Data dari Node B diterima.
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node C ke Firebase...
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 33 33 D7 41 CD CC 44 42 CF 00 00 00 BB 03 00 00 80 56 B6 47 
+Data dari Node B diterima.
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 66 66 CE 41 00 00 40 42 76 01 00 00 C0 05 00 00 00 A7 B6 47 
+Data dari Node C diterima.
+Gagal mengirim data Node C ke Firebase.
+Mengirim data Node B ke Firebase...
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 66 66 D6 41 33 33 45 42 D0 00 00 00 C0 03 00 00 80 51 B6 47 
+Data dari Node B diterima.
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node C ke Firebase...
+Gagal mengirim data Node C ke Firebase.
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 66 66 CE 41 00 00 40 42 76 01 00 00 C0 05 00 00 00 A5 B6 47 
+Data dari Node C diterima.
+Mengirim data Node B ke Firebase...
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 66 66 D6 41 33 33 45 42 D0 00 00 00 C0 03 00 00 80 51 B6 47 
+Data dari Node B diterima.
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node C ke Firebase...
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 66 66 D6 41 33 33 45 42 C7 00 00 00 C0 03 00 00 80 51 B6 47 
+Data dari Node B diterima.
+Gagal mengirim data Node C ke Firebase.
+Mengirim data Node B ke Firebase...
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 66 66 CE 41 00 00 40 42 7E 01 00 00 BF 05 00 00 00 A5 B6 47 
+Data dari Node C diterima.
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node C ke Firebase...
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 66 66 D6 41 33 33 45 42 C7 00 00 00 C3 03 00 00 00 4F B6 47 
+Data dari Node B diterima.
+Gagal mengirim data Node C ke Firebase.
+Mengirim data Node B ke Firebase...
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 66 66 CE 41 00 00 40 42 9C 01 00 00 BD 05 00 00 00 A4 B6 47 
+Data dari Node C diterima.
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 9A 99 D5 41 66 66 44 42 C8 00 00 00 C3 03 00 00 00 4F B6 47 
+Data dari Node B diterima.
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node C ke Firebase...
+Gagal mengirim data Node C ke Firebase.
+Mengirim data Node B ke Firebase...
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 9A 99 D5 41 66 66 44 42 C8 00 00 00 BD 03 00 00 80 50 B6 47 
+Data dari Node B diterima.
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 66 66 CE 41 00 00 40 42 9C 01 00 00 BD 05 00 00 80 A1 B6 47 
+Data dari Node C diterima.
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node C ke Firebase...
+Gagal mengirim data Node C ke Firebase.
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 9A 99 D5 41 66 66 48 42 D0 00 00 00 BD 03 00 00 80 50 B6 47 
+Data dari Node B diterima.
+Mengirim data Node B ke Firebase...
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node C ke Firebase...
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 66 66 CE 41 00 00 40 42 BB 01 00 00 B3 05 00 00 80 A1 B6 47 
+Data dari Node C diterima.
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 9A 99 D5 41 66 66 48 42 D0 00 00 00 C5 03 00 00 00 52 B6 47 
+Data dari Node B diterima.
+Gagal mengirim data Node C ke Firebase.
+Mengirim data Node B ke Firebase...
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node C ke Firebase...
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 9A 99 D5 41 66 66 48 42 D0 00 00 00 C5 03 00 00 00 52 B6 47 
+Data dari Node B diterima.
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 66 66 CE 41 00 00 40 42 BB 01 00 00 B3 05 00 00 80 A3 B6 47 
+Data dari Node C diterima.
+Gagal mengirim data Node C ke Firebase.
+Mengirim data Node B ke Firebase...
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 66 66 D6 41 00 00 4A 42 D0 00 00 00 B2 03 00 00 00 4E B6 47 
+Data dari Node B diterima.
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node C ke Firebase...
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 66 66 CE 41 00 00 40 42 BE 01 00 00 BB 06 00 00 00 A6 B6 47 
+Data dari Node C diterima.
+Gagal mengirim data Node C ke Firebase.
+Mengirim data Node B ke Firebase...
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 66 66 D6 41 00 00 4A 42 D0 00 00 00 B2 03 00 00 00 4E B6 47 
+Data dari Node B diterima.
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node C ke Firebase...
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 33 33 D7 41 CD CC 46 42 CB 00 00 00 B2 03 00 00 00 4E B6 47 
+Data dari Node B diterima.
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 66 66 CE 41 00 00 40 42 77 01 00 00 BD 05 00 00 00 A6 B6 47 
+Data dari Node C diterima.
+Gagal mengirim data Node C ke Firebase.
+Mengirim data Node B ke Firebase...
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node C ke Firebase...
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 33 33 D7 41 CD CC 46 42 CB 00 00 00 BD 03 00 00 00 50 B6 47 
+Data dari Node B diterima.
+Gagal mengirim data Node C ke Firebase.
+Mengirim data Node B ke Firebase...
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 9A 99 D1 41 00 00 40 42 77 01 00 00 BD 05 00 00 80 A8 B6 47 
+Data dari Node C diterima.
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 33 33 D7 41 66 66 48 42 CF 00 00 00 BD 03 00 00 00 50 B6 47 
+Data dari Node B diterima.
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node C ke Firebase...
+Gagal mengirim data Node C ke Firebase.
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 33 33 D7 41 66 66 48 42 CF 00 00 00 B6 03 00 00 80 51 B6 47 
+Mengirim data Node B ke Firebase...
+Data dari Node B diterima.
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 9A 99 D1 41 00 00 40 42 B0 01 00 00 BB 05 00 00 80 A7 B6 47 
+Data dari Node C diterima.
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node C ke Firebase...
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 33 33 D7 41 33 33 43 42 CC 00 00 00 B6 03 00 00 80 51 B6 47 
+Data dari Node B diterima.
+Gagal mengirim data Node C ke Firebase.
+Mengirim data Node B ke Firebase...
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 9A 99 D1 41 00 00 40 42 91 01 00 00 BC 05 00 00 80 A7 B6 47 
+Data dari Node C diterima.
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node C ke Firebase...
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 33 33 D7 41 33 33 43 42 CC 00 00 00 B0 03 00 00 80 51 B6 47 
+Data dari Node B diterima.
+Gagal mengirim data Node C ke Firebase.
+Mengirim data Node B ke Firebase...
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 33 33 D7 41 33 33 43 42 CC 00 00 00 B0 03 00 00 80 51 B6 47 
+Data dari Node B diterima.
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 9A 99 D1 41 00 00 40 42 91 01 00 00 BC 05 00 00 00 A4 B6 47 
+Data dari Node C diterima.
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node C ke Firebase...
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 33 33 D7 41 00 00 46 42 CE 00 00 00 B5 03 00 00 80 52 B6 47 
+Data dari Node B diterima.
+Gagal mengirim data Node C ke Firebase.
+Mengirim data Node B ke Firebase...
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node C ke Firebase...
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 9A 99 D1 41 00 00 40 42 70 01 00 00 BD 05 00 00 00 A2 B6 47 
+Data dari Node C diterima.
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 33 33 D7 41 00 00 46 42 CE 00 00 00 B5 03 00 00 80 52 B6 47 
+Data dari Node B diterima.
+Gagal mengirim data Node C ke Firebase.
+Mengirim data Node B ke Firebase...

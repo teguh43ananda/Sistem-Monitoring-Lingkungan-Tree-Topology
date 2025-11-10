@@ -1,0 +1,509 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+ESP-NOW siap menerima data.
+Konfigurasi Firebase selesai.
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Data dari Node B diterima.
+Menghubungkan ke WiFi...
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 124
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 158
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 236
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 110
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 92
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 226
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 59
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Data dari Node B diterima.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 221
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 232
+Data dari sumber tidak dikenal atau ukuran data salah.
+....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 76
+Data dari sumber tidak dikenal atau ukuran data salah.
+.Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 22
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 220
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 204
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 214
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 127
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 60
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 187
+Data dari sumber tidak dikenal atau ukuran data salah.
+.....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 43
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 39
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 43
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 89
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 221
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 147
+Data dari sumber tidak dikenal atau ukuran data salah.
+.....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 74
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 139
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 210
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 51
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 11
+Data dari sumber tidak dikenal atau ukuran data salah.
+.Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 221
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 37
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 122
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 80
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 251
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 211
+Data dari sumber tidak dikenal atau ukuran data salah.
+.......Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 64
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 241
+Data dari sumber tidak dikenal atau ukuran data salah.
+.....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 30
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 205
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 74
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 124
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 214
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 204
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 81
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 108
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 216
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 235
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 180
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 213
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Data dari Node B diterima.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 199
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 202
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Data dari Node C diterima.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 154
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 125
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 154
+Data dari sumber tidak dikenal atau ukuran data salah.
+.....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 12
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 141
+Data dari sumber tidak dikenal atau ukuran data salah.
+....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 250
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 234
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 126
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 108
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 234
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 202
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 221
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 90
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 39
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 206
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 202
+Data dari sumber tidak dikenal atau ukuran data salah.
+.....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 217
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 60
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 58
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 135
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 232
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 38
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 200
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 98
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 206
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 41
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 153
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 187
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 192
+Data dari sumber tidak dikenal atau ukuran data salah.
+.Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 215
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 185
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 137
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 109
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 36
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 184
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 183
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Data dari Node C diterima.
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Data dari Node B diterima.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 123
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 249
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 31
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 108
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 113
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 217
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 89
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 94
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 180
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 201
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 199
+Data dari sumber tidak dikenal atau ukuran data salah.
+.....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 28
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 182
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 185
+Data dari sumber tidak dikenal atau ukuran data salah.
+.Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 172
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 176
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 41
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 185
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 169
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 176
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 25
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 169
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 20
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 27
+Data dari sumber tidak dikenal atau ukuran data salah.
+.....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 192
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 207
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 138
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 28
+Data dari sumber tidak dikenal atau ukuran data salah.
+....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 122
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 240
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 16
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 248
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 191
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 232
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 234
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 232
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 169
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 153
+Data dari sumber tidak dikenal atau ukuran data salah.
+.....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 200
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 72
+Data dari sumber tidak dikenal atau ukuran data salah.
+.....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 186
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 56
+Data dari sumber tidak dikenal atau ukuran data salah.
+.ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+ESP-NOW siap menerima data.
+Konfigurasi Firebase selesai.
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Data dari Node C diterima.
+Menghubungkan ke WiFi...
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 163
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 24
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 8
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 135
+Data dari sumber tidak dikenal atau ukuran data salah.
+.Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 184
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 161
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 249
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 120
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 103
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 254
+Data dari sumber tidak dikenal atau ukuran data salah.
+....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 121
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 231
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 218
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 182
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 130
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 71
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 200
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 138
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 177
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 59
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 160
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 185
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 55
+Data dari sumber tidak dikenal atau ukuran data salah.
+.....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 155
+Data dari sumber tidak dikenal atau ukuran data salah.
+.......Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 153
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 22
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 164
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 249
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 134
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 6
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 246
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 154
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 150
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 146
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 246
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 230
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 164
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 161
+Data dari sumber tidak dikenal atau ukuran data salah.
+.....Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Data dari Node B diterima.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 74
+Data dari sumber tidak dikenal atau ukuran data salah.
+.....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 198
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Data dari Node C diterima.
+.......Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 116
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 140
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 197
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 182
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 39
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 162
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 25
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 170
+Data dari sumber tidak dikenal atau ukuran data salah.
+.....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 87
+Data dari sumber tidak dikenal atau ukuran data salah.
+.....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 171
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 34
+Data dari sumber tidak dikenal atau ukuran data salah.
+........Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 249
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 152
+Data dari sumber tidak dikenal atau ukuran data salah.
+.......Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 215
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 156
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 43
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 160
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 148
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 215
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 229
+Data dari sumber tidak dikenal atau ukuran data salah.
+.Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 91
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 72
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 139
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 135
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 183
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 234
+Data dari sumber tidak dikenal atau ukuran data salah.
+.....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 167
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 55
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 214
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 0
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 151
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 39
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Data dari Node C diterima.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 108
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 143
+Data dari sumber tidak dikenal atau ukuran data salah.
+.....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 23
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 11
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 155
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 227
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 104
+Data dari sumber tidak dikenal atau ukuran data salah.
+.Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 136
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 187
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 249
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 236
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 118
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 143
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 125
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 227
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 103
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 87
+Data dari sumber tidak dikenal atau ukuran data salah.
+.....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 206
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 70
+Data dari sumber tidak dikenal atau ukuran data salah.
+....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 100
+Data dari sumber tidak dikenal atau ukuran data salah.
+.Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 140
+Data dari sumber tidak dikenal atau ukuran data salah.
+.......Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 54
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 117
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 37
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 136
+Data dari sumber tidak dikenal atau ukuran data salah.
+...Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 117
+Data dari sumber tidak dikenal atau ukuran data salah.
+Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 24
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 40
+Data dari sumber tidak dikenal atau ukuran data salah.
+..Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 183
+Data dari sumber tidak dikenal atau ukuran data salah.
+.....Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 36
+Data dari sumber tidak dikenal atau ukuran data salah.
+........Data diterima dari: 5E:BE:96:23:E9:80, panjang data: 176
+Data dari sumber tidak dikenal atau ukuran data salah.
+...............

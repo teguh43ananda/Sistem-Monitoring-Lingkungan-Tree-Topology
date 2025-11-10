@@ -1,0 +1,465 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+WiFi Mode: WIFI_STA diaktifkan.
+ESP-NOW Receiver di Node A Siap!
+Menghubungkan ke WiFi...
+WiFi Terhubung.
+Firebase Terhubung.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.30 °C
+ Kelembapan: 58.00 %
+ AirQuality: 368
+ Cahaya: 1296
+Tekanan: 93370.00 hPa
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+Error: response payload read timed out
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Error: response payload read timed out
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+=== Data diterima dari Node C ===
+ Suhu: -0.50 °C
+ Kelembapan: 14.00 %
+ AirQuality: 118
+ Cahaya: 1865
+ Tekanan: 93543.00 hPa
+Error: response payload read timed out
+Error: response payload read timed out
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.20 °C
+ Kelembapan: 57.90 %
+ AirQuality: 370
+ Cahaya: 1485
+Tekanan: 93371.00 hPa
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.20 °C
+ Kelembapan: 58.30 %
+ AirQuality: 381
+ Cahaya: 1478
+Tekanan: 93377.00 hPa
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.20 °C
+ Kelembapan: 58.20 %
+ AirQuality: 373
+ Cahaya: 1479
+Tekanan: 93373.00 hPa
+Humidity NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node C ===
+ Suhu: -0.60 °C
+ Kelembapan: 14.10 %
+ AirQuality: 112
+ Cahaya: 1856
+ Tekanan: 93537.00 hPa
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.30 °C
+ Kelembapan: 58.20 %
+ AirQuality: 375
+ Cahaya: 1471
+Tekanan: 93377.00 hPa
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.30 °C
+ Kelembapan: 58.30 %
+ AirQuality: 379
+ Cahaya: 1467
+Tekanan: 93375.00 hPa
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.30 °C
+ Kelembapan: 58.10 %
+ AirQuality: 381
+ Cahaya: 1468
+Tekanan: 93377.00 hPa
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.40 °C
+ Kelembapan: 57.90 %
+ AirQuality: 376
+ Cahaya: 1462
+Tekanan: 93372.00 hPa
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.30 °C
+ Kelembapan: 57.80 %
+ AirQuality: 380
+ Cahaya: 1467
+Tekanan: 93374.00 hPa
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.20 °C
+ Kelembapan: 57.90 %
+ AirQuality: 378
+ Cahaya: 1472
+Tekanan: 93374.00 hPa
+Error: response payload read timed out
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.40 °C
+ Kelembapan: 57.80 %
+ AirQuality: 387
+ Cahaya: 1473
+Tekanan: 93374.00 hPa
+=== Data diterima dari Node C ===
+ Suhu: -0.70 °C
+ Kelembapan: 14.10 %
+ AirQuality: 345
+ Cahaya: 1840
+ Tekanan: 93535.00 hPa
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node C ===
+ Suhu: -0.70 °C
+ Kelembapan: 14.20 %
+ AirQuality: 109
+ Cahaya: 1833
+ Tekanan: 93545.00 hPa
+Pressure NodeC berhasil dikirim ke Firebase.
+Humidity NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.30 °C
+ Kelembapan: 57.90 %
+ AirQuality: 378
+ Cahaya: 1465
+Tekanan: 93372.00 hPa
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.30 °C
+ Kelembapan: 57.70 %
+ AirQuality: 386
+ Cahaya: 1461
+Tekanan: 93371.00 hPa
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node C ===
+ Suhu: -0.70 °C
+ Kelembapan: 14.00 %
+ AirQuality: 122
+ Cahaya: 1831
+ Tekanan: 93541.00 hPa
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.30 °C
+ Kelembapan: 57.70 %
+ AirQuality: 384
+ Cahaya: 1459
+Tekanan: 93374.00 hPa
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.20 °C
+ Kelembapan: 57.70 %
+ AirQuality: 384
+ Cahaya: 1456
+Tekanan: 93370.00 hPa
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.30 °C
+ Kelembapan: 57.80 %
+ AirQuality: 384
+ Cahaya: 1456
+Tekanan: 93376.00 hPa
+Error: response payload read timed out
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.10 °C
+ Kelembapan: 57.70 %
+ AirQuality: 386
+ Cahaya: 1453
+Tekanan: 93373.00 hPa
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.20 °C
+ Kelembapan: 57.80 %
+ AirQuality: 390
+ Cahaya: 1459
+Tekanan: 93374.00 hPa
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.10 °C
+ Kelembapan: 57.80 %
+ AirQuality: 399
+ Cahaya: 1452
+Tekanan: 93379.00 hPa
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+=== Data diterima dari Node C ===
+ Suhu: -0.80 °C
+ Kelembapan: 14.20 %
+ AirQuality: 388
+ Cahaya: 1811
+ Tekanan: 93541.00 hPa
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.10 °C
+ Kelembapan: 58.00 %
+ AirQuality: 389
+ Cahaya: 1447
+Tekanan: 93379.00 hPa
+Pressure NodeC berhasil dikirim ke Firebase.
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node C ===
+ Suhu: -0.80 °C
+ Kelembapan: 14.60 %
+ AirQuality: 305
+ Cahaya: 1808
+ Tekanan: 93537.00 hPa
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.10 °C
+ Kelembapan: 58.30 %
+ AirQuality: 399
+ Cahaya: 1450
+Tekanan: 93374.00 hPa
+Humidity NodeC berhasil dikirim ke Firebase.
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+Pressure NodeB berhasil dikirim ke Firebase.
+Error: response payload read timed out
+Air Quality NodeB berhasil dikirim ke Firebase.
+LDR Value NodeB berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.10 °C
+ Kelembapan: 58.50 %
+ AirQuality: 402
+ Cahaya: 1463
+Tekanan: 93375.00 hPa
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+Humidity NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.10 °C
+ Kelembapan: 58.50 %
+ AirQuality: 400
+ Cahaya: 1444
+Tekanan: 93370.00 hPa
+Air Quality NodeC berhasil dikirim ke Firebase.
+LDR Value NodeC berhasil dikirim ke Firebase.
+Temperature NodeB berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.10 °C
+ Kelembapan: 58.50 %
+ AirQuality: 400
+ Cahaya: 1442
+Tekanan: 93372.00 hPa
+Error: response payload read timed out
+Humidity NodeB berhasil dikirim ke Firebase.
+Air Quality NodeB berhasil dikirim ke Firebase.
+LDR Value NodeB berhasil dikirim ke Firebase.
+Temperature NodeC berhasil dikirim ke Firebase.
+Pressure NodeC berhasil dikirim ke Firebase.
+=== Data diterima dari Node B ===
+ Suhu: 23.20 °C
+ Kelembapan: 58.40 %
+ AirQuality: 410
+ Cahaya: 1438
+Tekanan: 93377.00 hPa
+Humidity NodeC berhasil dikirim ke Firebase.

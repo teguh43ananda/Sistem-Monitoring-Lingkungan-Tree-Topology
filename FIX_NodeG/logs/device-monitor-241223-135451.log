@@ -1,0 +1,40 @@
+Program dimulai: Membaca data LDR
+Nilai LDR: 1362
+Sent data successfully
+====================
+Nilai LDR: 1362
+Air Quality: 939
+====================
+Data send status: Fail
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+Program dimulai: Membaca data LDR
+Nilai LDR: 1371
+Sent data successfully
+====================
+Nilai LDR: 1371
+Air Quality: 906
+====================
+Data send status: Fail
+Nilai LDR: 1364
+Sent data successfully
+====================
+Nilai LDR: 1364
+Air Quality: 742
+====================
+Data send status: Fail
+Nilai LDR: 1350
+Sent data successfully
+====================
+Nilai LDR: 1350
+Air Quality: 752
+====================
+Data send status: Fail

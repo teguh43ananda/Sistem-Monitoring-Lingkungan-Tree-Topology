@@ -1,0 +1,2618 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+ESP-NOW Receiver di Node A Siap!
+Menunggu data dari Node B...
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.50 %
+Air Quality: 470
+Intensitas Cahaya: 3118
+Tekanan: 93657.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 461
+Intensitas Cahaya: 3138
+Tekanan: 93655.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 464
+Intensitas Cahaya: 3153
+Tekanan: 93654.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 476
+Intensitas Cahaya: 2987
+Tekanan: 93657.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.10 %
+Air Quality: 471
+Intensitas Cahaya: 3413
+Tekanan: 93656.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 74.60 %
+Air Quality: 466
+Intensitas Cahaya: 3231
+Tekanan: 93659.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.50 °C
+Kelembapan: 74.90 %
+Air Quality: 474
+Intensitas Cahaya: 3025
+Tekanan: 93652.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.00 %
+Air Quality: 464
+Intensitas Cahaya: 3301
+Tekanan: 93660.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 74.90 %
+Air Quality: 450
+Intensitas Cahaya: 3233
+Tekanan: 93657.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 74.90 %
+Air Quality: 463
+Intensitas Cahaya: 3280
+Tekanan: 93647.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 468
+Intensitas Cahaya: 3293
+Tekanan: 93650.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.10 %
+Air Quality: 468
+Intensitas Cahaya: 3334
+Tekanan: 93649.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.20 %
+Air Quality: 464
+Intensitas Cahaya: 3280
+Tekanan: 93653.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.40 %
+Air Quality: 471
+Intensitas Cahaya: 3431
+Tekanan: 93655.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 76.00 %
+Air Quality: 485
+Intensitas Cahaya: 3406
+Tekanan: 93652.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.00 %
+Air Quality: 476
+Intensitas Cahaya: 3391
+Tekanan: 93654.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 74.70 %
+Air Quality: 432
+Intensitas Cahaya: 2086
+Tekanan: 93650.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.20 %
+Air Quality: 469
+Intensitas Cahaya: 1515
+Tekanan: 93655.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.00 %
+Air Quality: 469
+Intensitas Cahaya: 1498
+Tekanan: 93650.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 74.90 %
+Air Quality: 461
+Intensitas Cahaya: 1455
+Tekanan: 93654.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 74.80 %
+Air Quality: 469
+Intensitas Cahaya: 1409
+Tekanan: 93657.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 74.50 %
+Air Quality: 464
+Intensitas Cahaya: 1409
+Tekanan: 93658.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.20 %
+Air Quality: 466
+Intensitas Cahaya: 1393
+Tekanan: 93652.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.50 %
+Air Quality: 483
+Intensitas Cahaya: 1403
+Tekanan: 93651.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.70 %
+Air Quality: 479
+Intensitas Cahaya: 1374
+Tekanan: 93658.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 465
+Intensitas Cahaya: 1391
+Tekanan: 93654.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.40 %
+Air Quality: 464
+Intensitas Cahaya: 1364
+Tekanan: 93657.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.10 %
+Air Quality: 464
+Intensitas Cahaya: 1365
+Tekanan: 93655.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 75.00 %
+Air Quality: 471
+Intensitas Cahaya: 1370
+Tekanan: 93656.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.20 %
+Air Quality: 467
+Intensitas Cahaya: 1825
+Tekanan: 93658.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.00 %
+Air Quality: 466
+Intensitas Cahaya: 1490
+Tekanan: 93653.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.10 %
+Air Quality: 469
+Intensitas Cahaya: 1368
+Tekanan: 93658.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 479
+Intensitas Cahaya: 1365
+Tekanan: 93660.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.40 %
+Air Quality: 482
+Intensitas Cahaya: 1414
+Tekanan: 93654.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 75.20 %
+Air Quality: 482
+Intensitas Cahaya: 2592
+Tekanan: 93648.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 75.50 %
+Air Quality: 491
+Intensitas Cahaya: 1411
+Tekanan: 93655.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 75.40 %
+Air Quality: 484
+Intensitas Cahaya: 1827
+Tekanan: 93657.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 75.00 %
+Air Quality: 481
+Intensitas Cahaya: 2442
+Tekanan: 93650.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.70 %
+Air Quality: 488
+Intensitas Cahaya: 1412
+Tekanan: 93653.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 75.10 %
+Air Quality: 464
+Intensitas Cahaya: 1398
+Tekanan: 93655.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 75.00 %
+Air Quality: 471
+Intensitas Cahaya: 1409
+Tekanan: 93656.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.90 %
+Air Quality: 450
+Intensitas Cahaya: 1397
+Tekanan: 93651.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.90 %
+Air Quality: 466
+Intensitas Cahaya: 1586
+Tekanan: 93650.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.70 %
+Air Quality: 467
+Intensitas Cahaya: 1497
+Tekanan: 93650.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.70 %
+Air Quality: 453
+Intensitas Cahaya: 1424
+Tekanan: 93650.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.80 %
+Air Quality: 466
+Intensitas Cahaya: 1587
+Tekanan: 93649.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.70 %
+Air Quality: 473
+Intensitas Cahaya: 1728
+Tekanan: 93647.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.40 %
+Air Quality: 465
+Intensitas Cahaya: 1559
+Tekanan: 93651.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.70 %
+Air Quality: 472
+Intensitas Cahaya: 1559
+Tekanan: 93652.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.70 %
+Air Quality: 473
+Intensitas Cahaya: 1535
+Tekanan: 93651.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.90 %
+Air Quality: 463
+Intensitas Cahaya: 1569
+Tekanan: 93649.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 75.10 %
+Air Quality: 486
+Intensitas Cahaya: 1557
+Tekanan: 93655.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.60 %
+Air Quality: 464
+Intensitas Cahaya: 1563
+Tekanan: 93654.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.80 %
+Air Quality: 480
+Intensitas Cahaya: 1584
+Tekanan: 93649.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.70 %
+Air Quality: 472
+Intensitas Cahaya: 1585
+Tekanan: 93654.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.50 %
+Air Quality: 469
+Intensitas Cahaya: 1600
+Tekanan: 93649.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.50 %
+Air Quality: 447
+Intensitas Cahaya: 1583
+Tekanan: 93653.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.70 %
+Air Quality: 436
+Intensitas Cahaya: 1591
+Tekanan: 93651.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.50 %
+Air Quality: 490
+Intensitas Cahaya: 1609
+Tekanan: 93647.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.90 %
+Air Quality: 479
+Intensitas Cahaya: 1568
+Tekanan: 93655.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.70 %
+Air Quality: 478
+Intensitas Cahaya: 1596
+Tekanan: 93653.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.70 %
+Air Quality: 474
+Intensitas Cahaya: 1559
+Tekanan: 93645.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.40 %
+Air Quality: 471
+Intensitas Cahaya: 1566
+Tekanan: 93650.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.60 %
+Air Quality: 477
+Intensitas Cahaya: 1615
+Tekanan: 93648.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.90 %
+Air Quality: 474
+Intensitas Cahaya: 1535
+Tekanan: 93648.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.50 %
+Air Quality: 482
+Intensitas Cahaya: 1535
+Tekanan: 93650.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.40 %
+Air Quality: 468
+Intensitas Cahaya: 1505
+Tekanan: 93655.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.40 %
+Air Quality: 549
+Intensitas Cahaya: 1505
+Tekanan: 93647.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.50 %
+Air Quality: 472
+Intensitas Cahaya: 1499
+Tekanan: 93648.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.40 %
+Air Quality: 465
+Intensitas Cahaya: 1505
+Tekanan: 93652.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.50 %
+Air Quality: 470
+Intensitas Cahaya: 1495
+Tekanan: 93651.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.90 %
+Air Quality: 483
+Intensitas Cahaya: 1498
+Tekanan: 93647.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 75.20 %
+Air Quality: 486
+Intensitas Cahaya: 1495
+Tekanan: 93646.00 hPa
+========================
+
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.90 %
+Air Quality: 482
+Intensitas Cahaya: 1489
+Tekanan: 93644.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.10 %
+Air Quality: 471
+Intensitas Cahaya: 1487
+Tekanan: 93645.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 73.90 %
+Air Quality: 455
+Intensitas Cahaya: 1489
+Tekanan: 93649.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.10 %
+Air Quality: 471
+Intensitas Cahaya: 1488
+Tekanan: 93647.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 74.10 %
+Air Quality: 472
+Intensitas Cahaya: 1489
+Tekanan: 93647.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 74.20 %
+Air Quality: 483
+Intensitas Cahaya: 1486
+Tekanan: 93641.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 74.70 %
+Air Quality: 427
+Intensitas Cahaya: 1488
+Tekanan: 93652.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.40 %
+Air Quality: 485
+Intensitas Cahaya: 1485
+Tekanan: 93645.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 75.00 %
+Air Quality: 473
+Intensitas Cahaya: 1521
+Tekanan: 93646.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.00 %
+Air Quality: 489
+Intensitas Cahaya: 1490
+Tekanan: 93642.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 76.00 %
+Air Quality: 491
+Intensitas Cahaya: 1493
+Tekanan: 93643.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 75.60 %
+Air Quality: 483
+Intensitas Cahaya: 1518
+Tekanan: 93639.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 75.20 %
+Air Quality: 477
+Intensitas Cahaya: 1490
+Tekanan: 93639.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 75.00 %
+Air Quality: 478
+Intensitas Cahaya: 1501
+Tekanan: 93639.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 75.20 %
+Air Quality: 486
+Intensitas Cahaya: 1490
+Tekanan: 93638.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 75.20 %
+Air Quality: 498
+Intensitas Cahaya: 1487
+Tekanan: 93634.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.90 %
+Air Quality: 475
+Intensitas Cahaya: 1484
+Tekanan: 93641.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.70 %
+Air Quality: 474
+Intensitas Cahaya: 1493
+Tekanan: 93635.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.50 %
+Air Quality: 484
+Intensitas Cahaya: 1488
+Tekanan: 93630.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.20 %
+Air Quality: 465
+Intensitas Cahaya: 1484
+Tekanan: 93639.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 74.10 %
+Air Quality: 471
+Intensitas Cahaya: 1488
+Tekanan: 93637.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 74.20 %
+Air Quality: 472
+Intensitas Cahaya: 1483
+Tekanan: 93638.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 74.30 %
+Air Quality: 486
+Intensitas Cahaya: 1488
+Tekanan: 93635.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 74.40 %
+Air Quality: 474
+Intensitas Cahaya: 1468
+Tekanan: 93635.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 74.60 %
+Air Quality: 468
+Intensitas Cahaya: 1488
+Tekanan: 93638.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.50 °C
+Kelembapan: 74.60 %
+Air Quality: 471
+Intensitas Cahaya: 1488
+Tekanan: 93643.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 74.70 %
+Air Quality: 474
+Intensitas Cahaya: 1482
+Tekanan: 93634.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 74.80 %
+Air Quality: 475
+Intensitas Cahaya: 1487
+Tekanan: 93635.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 76.40 %
+Air Quality: 493
+Intensitas Cahaya: 1511
+Tekanan: 93632.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 76.80 %
+Air Quality: 497
+Intensitas Cahaya: 3090
+Tekanan: 93630.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 76.40 %
+Air Quality: 504
+Intensitas Cahaya: 1595
+Tekanan: 93639.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 76.10 %
+Air Quality: 496
+Intensitas Cahaya: 1578
+Tekanan: 93634.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 75.80 %
+Air Quality: 490
+Intensitas Cahaya: 2943
+Tekanan: 93634.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 75.20 %
+Air Quality: 488
+Intensitas Cahaya: 1591
+Tekanan: 93627.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 75.40 %
+Air Quality: 485
+Intensitas Cahaya: 1581
+Tekanan: 93631.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 75.80 %
+Air Quality: 491
+Intensitas Cahaya: 1535
+Tekanan: 93628.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 75.20 %
+Air Quality: 486
+Intensitas Cahaya: 2288
+Tekanan: 93635.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 75.00 %
+Air Quality: 487
+Intensitas Cahaya: 1502
+Tekanan: 93636.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 74.70 %
+Air Quality: 464
+Intensitas Cahaya: 1514
+Tekanan: 93625.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.80 %
+Air Quality: 464
+Intensitas Cahaya: 1495
+Tekanan: 93634.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 75.10 %
+Air Quality: 486
+Intensitas Cahaya: 1497
+Tekanan: 93633.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.50 %
+Air Quality: 486
+Intensitas Cahaya: 1503
+Tekanan: 93631.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.30 %
+Air Quality: 477
+Intensitas Cahaya: 1495
+Tekanan: 93629.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.60 %
+Air Quality: 477
+Intensitas Cahaya: 1495
+Tekanan: 93626.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 75.20 %
+Air Quality: 491
+Intensitas Cahaya: 1501
+Tekanan: 93631.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.70 %
+Air Quality: 486
+Intensitas Cahaya: 1664
+Tekanan: 93635.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.80 %
+Air Quality: 486
+Intensitas Cahaya: 1485
+Tekanan: 93629.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.80 %
+Air Quality: 483
+Intensitas Cahaya: 3120
+Tekanan: 93628.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 75.10 %
+Air Quality: 490
+Intensitas Cahaya: 1853
+Tekanan: 93629.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.80 %
+Air Quality: 486
+Intensitas Cahaya: 1519
+Tekanan: 93624.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 75.00 %
+Air Quality: 487
+Intensitas Cahaya: 1494
+Tekanan: 93630.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 75.10 %
+Air Quality: 491
+Intensitas Cahaya: 1485
+Tekanan: 93629.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1480
+Tekanan: 93633.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 75.20 %
+Air Quality: 487
+Intensitas Cahaya: 1482
+Tekanan: 93632.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 74.90 %
+Air Quality: 488
+Intensitas Cahaya: 1481
+Tekanan: 93631.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.70 %
+Air Quality: 486
+Intensitas Cahaya: 1506
+Tekanan: 93632.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 74.60 %
+Air Quality: 477
+Intensitas Cahaya: 1523
+Tekanan: 93629.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 74.30 %
+Air Quality: 488
+Intensitas Cahaya: 1525
+Tekanan: 93631.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 74.20 %
+Air Quality: 471
+Intensitas Cahaya: 1518
+Tekanan: 93631.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 74.30 %
+Air Quality: 471
+Intensitas Cahaya: 1512
+Tekanan: 93630.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 74.40 %
+Air Quality: 484
+Intensitas Cahaya: 1518
+Tekanan: 93639.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.60 %
+Air Quality: 490
+Intensitas Cahaya: 1475
+Tekanan: 93628.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.20 %
+Air Quality: 481
+Intensitas Cahaya: 1479
+Tekanan: 93631.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.20 %
+Air Quality: 486
+Intensitas Cahaya: 1477
+Tekanan: 93626.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.60 °C
+Kelembapan: 75.70 %
+Air Quality: 491
+Intensitas Cahaya: 1474
+Tekanan: 93627.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 75.40 %
+Air Quality: 494
+Intensitas Cahaya: 1495
+Tekanan: 93636.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 75.90 %
+Air Quality: 510
+Intensitas Cahaya: 1513
+Tekanan: 93629.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 75.20 %
+Air Quality: 509
+Intensitas Cahaya: 1482
+Tekanan: 93632.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 74.80 %
+Air Quality: 489
+Intensitas Cahaya: 1487
+Tekanan: 93621.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 74.90 %
+Air Quality: 487
+Intensitas Cahaya: 1478
+Tekanan: 93626.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 75.10 %
+Air Quality: 490
+Intensitas Cahaya: 1489
+Tekanan: 93631.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 75.30 %
+Air Quality: 523
+Intensitas Cahaya: 1499
+Tekanan: 93630.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.70 %
+Air Quality: 490
+Intensitas Cahaya: 1501
+Tekanan: 93629.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.60 %
+Air Quality: 496
+Intensitas Cahaya: 1478
+Tekanan: 93624.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.70 %
+Air Quality: 482
+Intensitas Cahaya: 1440
+Tekanan: 93633.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 74.40 %
+Air Quality: 479
+Intensitas Cahaya: 1497
+Tekanan: 93633.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.80 %
+Air Quality: 489
+Intensitas Cahaya: 1487
+Tekanan: 93631.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.90 %
+Air Quality: 490
+Intensitas Cahaya: 1507
+Tekanan: 93630.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.40 %
+Air Quality: 486
+Intensitas Cahaya: 1486
+Tekanan: 93627.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.40 %
+Air Quality: 490
+Intensitas Cahaya: 1487
+Tekanan: 93627.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.50 %
+Air Quality: 485
+Intensitas Cahaya: 1479
+Tekanan: 93630.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 75.00 %
+Air Quality: 502
+Intensitas Cahaya: 1494
+Tekanan: 93626.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.90 %
+Air Quality: 496
+Intensitas Cahaya: 1465
+Tekanan: 93630.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.50 %
+Air Quality: 511
+Intensitas Cahaya: 1485
+Tekanan: 93632.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.70 °C
+Kelembapan: 74.90 %
+Air Quality: 487
+Intensitas Cahaya: 1505
+Tekanan: 93626.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 75.90 %
+Air Quality: 505
+Intensitas Cahaya: 1488
+Tekanan: 93626.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 74.80 %
+Air Quality: 478
+Intensitas Cahaya: 1494
+Tekanan: 93633.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 75.00 %
+Air Quality: 496
+Intensitas Cahaya: 1574
+Tekanan: 93628.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 75.50 %
+Air Quality: 493
+Intensitas Cahaya: 1535
+Tekanan: 93631.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 75.40 %
+Air Quality: 498
+Intensitas Cahaya: 1574
+Tekanan: 93629.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.60 %
+Air Quality: 497
+Intensitas Cahaya: 1584
+Tekanan: 93630.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.80 °C
+Kelembapan: 75.20 %
+Air Quality: 497
+Intensitas Cahaya: 1569
+Tekanan: 93619.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.70 %
+Air Quality: 495
+Intensitas Cahaya: 1529
+Tekanan: 93623.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.10 %
+Air Quality: 495
+Intensitas Cahaya: 1558
+Tekanan: 93627.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.40 %
+Air Quality: 536
+Intensitas Cahaya: 1529
+Tekanan: 93621.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.80 %
+Air Quality: 511
+Intensitas Cahaya: 1569
+Tekanan: 93625.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.60 %
+Air Quality: 510
+Intensitas Cahaya: 1531
+Tekanan: 93621.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 75.30 %
+Air Quality: 528
+Intensitas Cahaya: 1581
+Tekanan: 93625.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.80 %
+Air Quality: 506
+Intensitas Cahaya: 1526
+Tekanan: 93622.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.00 °C
+Kelembapan: 75.70 %
+Air Quality: 562
+Intensitas Cahaya: 1558
+Tekanan: 93624.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.00 °C
+Kelembapan: 75.50 %
+Air Quality: 539
+Intensitas Cahaya: 1559
+Tekanan: 93631.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.00 °C
+Kelembapan: 75.40 %
+Air Quality: 545
+Intensitas Cahaya: 1535
+Tekanan: 93621.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.00 °C
+Kelembapan: 74.40 %
+Air Quality: 526
+Intensitas Cahaya: 1530
+Tekanan: 93627.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.00 °C
+Kelembapan: 74.50 %
+Air Quality: 528
+Intensitas Cahaya: 1520
+Tekanan: 93623.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.00 °C
+Kelembapan: 74.30 %
+Air Quality: 561
+Intensitas Cahaya: 1535
+Tekanan: 93625.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.00 °C
+Kelembapan: 74.60 %
+Air Quality: 531
+Intensitas Cahaya: 1503
+Tekanan: 93631.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.00 °C
+Kelembapan: 74.10 %
+Air Quality: 510
+Intensitas Cahaya: 1492
+Tekanan: 93630.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.10 °C
+Kelembapan: 74.00 %
+Air Quality: 506
+Intensitas Cahaya: 1493
+Tekanan: 93626.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.00 °C
+Kelembapan: 74.10 %
+Air Quality: 500
+Intensitas Cahaya: 1505
+Tekanan: 93621.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.00 °C
+Kelembapan: 74.40 %
+Air Quality: 509
+Intensitas Cahaya: 1483
+Tekanan: 93618.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.10 °C
+Kelembapan: 74.70 %
+Air Quality: 511
+Intensitas Cahaya: 1514
+Tekanan: 93625.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.10 °C
+Kelembapan: 74.50 %
+Air Quality: 497
+Intensitas Cahaya: 1442
+Tekanan: 93623.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.10 °C
+Kelembapan: 75.20 %
+Air Quality: 528
+Intensitas Cahaya: 1482
+Tekanan: 93627.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.10 °C
+Kelembapan: 75.60 %
+Air Quality: 511
+Intensitas Cahaya: 1555
+Tekanan: 93619.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.10 °C
+Kelembapan: 74.60 %
+Air Quality: 502
+Intensitas Cahaya: 1457
+Tekanan: 93627.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.10 °C
+Kelembapan: 74.50 %
+Air Quality: 490
+Intensitas Cahaya: 1447
+Tekanan: 93625.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.10 °C
+Kelembapan: 74.10 %
+Air Quality: 558
+Intensitas Cahaya: 2790
+Tekanan: 93620.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.10 °C
+Kelembapan: 74.60 %
+Air Quality: 510
+Intensitas Cahaya: 1443
+Tekanan: 93622.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.10 °C
+Kelembapan: 75.00 %
+Air Quality: 503
+Intensitas Cahaya: 1458
+Tekanan: 93622.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.10 °C
+Kelembapan: 74.70 %
+Air Quality: 511
+Intensitas Cahaya: 1449
+Tekanan: 93624.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.00 °C
+Kelembapan: 74.00 %
+Air Quality: 500
+Intensitas Cahaya: 1458
+Tekanan: 93625.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.00 °C
+Kelembapan: 74.10 %
+Air Quality: 506
+Intensitas Cahaya: 1441
+Tekanan: 93625.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.00 °C
+Kelembapan: 74.10 %
+Air Quality: 496
+Intensitas Cahaya: 1469
+Tekanan: 93623.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.10 °C
+Kelembapan: 74.70 %
+Air Quality: 497
+Intensitas Cahaya: 1458
+Tekanan: 93625.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.10 °C
+Kelembapan: 73.70 %
+Air Quality: 496
+Intensitas Cahaya: 1431
+Tekanan: 93624.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.00 °C
+Kelembapan: 73.50 %
+Air Quality: 496
+Intensitas Cahaya: 1431
+Tekanan: 93623.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.10 °C
+Kelembapan: 75.30 %
+Air Quality: 507
+Intensitas Cahaya: 1328
+Tekanan: 93628.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 28.90 °C
+Kelembapan: 74.20 %
+Air Quality: 497
+Intensitas Cahaya: 1315
+Tekanan: 93622.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa
+Data terbaru diterima dan diproses.
+=== Data diterima dari Node B ===
+Suhu: 29.00 °C
+Kelembapan: 74.00 %
+Air Quality: 533
+Intensitas Cahaya: 1306
+Tekanan: 93588.00 hPa
+========================
+
+=== Data diterima dari Node C ===
+Suhu: 28.60 °C
+Kelembapan: 75.30 %
+Air Quality: 499
+Intensitas Cahaya: 1506
+Tekanan: 93655.00 hPa

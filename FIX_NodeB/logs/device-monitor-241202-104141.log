@@ -1,0 +1,1822 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+ESP-NOW Receiver dan Sender Siap!
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 64.00 %
+Air Quality: 597
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 63.90 %
+Air Quality: 592
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 64.00 %
+Air Quality: 592
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 64.20 %
+Air Quality: 581
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 64.20 %
+Air Quality: 578
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 63.90 %
+Air Quality: 569
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 63.90 %
+Air Quality: 563
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.10 °C
+Kelembapan: 64.10 %
+Air Quality: 572
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 64.30 %
+Air Quality: 564
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 63.90 %
+Air Quality: 560
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 63.80 %
+Air Quality: 550
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 63.90 %
+Air Quality: 542
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 64.30 %
+Air Quality: 545
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 64.30 %
+Air Quality: 545
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 64.40 %
+Air Quality: 535
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 64.30 %
+Air Quality: 535
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.20 °C
+Kelembapan: 64.20 %
+Air Quality: 531
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 64.30 %
+Air Quality: 532
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 64.10 %
+Air Quality: 528
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 64.00 %
+Air Quality: 528
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 64.10 %
+Air Quality: 511
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 63.80 %
+Air Quality: 523
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 63.80 %
+Air Quality: 505
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 63.80 %
+Air Quality: 511
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.90 %
+Air Quality: 502
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 63.50 %
+Air Quality: 500
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 63.50 %
+Air Quality: 498
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.60 %
+Air Quality: 503
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 64.00 %
+Air Quality: 498
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.60 %
+Air Quality: 496
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.50 %
+Air Quality: 496
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 64.90 %
+Air Quality: 506
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 66.80 %
+Air Quality: 498
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 65.10 %
+Air Quality: 496
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 64.20 %
+Air Quality: 490
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.70 %
+Air Quality: 487
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.40 %
+Air Quality: 484
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.30 %
+Air Quality: 468
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.80 %
+Air Quality: 481
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 64.10 %
+Air Quality: 480
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 64.10 %
+Air Quality: 485
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.70 °C
+Kelembapan: 64.00 %
+Air Quality: 481
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.90 %
+Air Quality: 481
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.70 °C
+Kelembapan: 64.10 %
+Air Quality: 480
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.80 °C
+Kelembapan: 63.70 %
+Air Quality: 477
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.70 °C
+Kelembapan: 63.20 %
+Air Quality: 475
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.70 °C
+Kelembapan: 63.00 %
+Air Quality: 464
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.80 °C
+Kelembapan: 62.90 %
+Air Quality: 470
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.80 °C
+Kelembapan: 62.70 %
+Air Quality: 464
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.80 °C
+Kelembapan: 62.50 %
+Air Quality: 466
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.70 °C
+Kelembapan: 62.50 %
+Air Quality: 464
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.70 °C
+Kelembapan: 64.20 %
+Air Quality: 477
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.70 °C
+Kelembapan: 63.80 %
+Air Quality: 469
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.70 °C
+Kelembapan: 63.10 %
+Air Quality: 463
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 689
+Tekanan: 93436.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.70 °C
+Kelembapan: 62.90 %
+Air Quality: 459
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 657
+Tekanan: 93434.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.80 °C
+Kelembapan: 63.30 %
+Air Quality: 467
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 658
+Tekanan: 93432.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.00 %
+Air Quality: 458
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 623
+Tekanan: 93433.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 62.70 %
+Air Quality: 454
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 628
+Tekanan: 93425.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.90 %
+Air Quality: 450
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 641
+Tekanan: 93433.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.70 °C
+Kelembapan: 63.50 %
+Air Quality: 451
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 649
+Tekanan: 93433.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.70 °C
+Kelembapan: 62.90 %
+Air Quality: 453
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 633
+Tekanan: 93436.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 62.80 %
+Air Quality: 454
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 646
+Tekanan: 93430.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.00 %
+Air Quality: 452
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 707
+Tekanan: 93429.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.50 %
+Air Quality: 450
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 625
+Tekanan: 93422.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.00 %
+Air Quality: 448
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 647
+Tekanan: 93430.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.70 °C
+Kelembapan: 62.80 %
+Air Quality: 447
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 625
+Tekanan: 93427.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.30 %
+Air Quality: 457
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 642
+Tekanan: 93430.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.30 %
+Air Quality: 452
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 656
+Tekanan: 93432.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.30 %
+Air Quality: 446
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 646
+Tekanan: 93436.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.70 °C
+Kelembapan: 63.30 %
+Air Quality: 443
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 646
+Tekanan: 93439.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.50 %
+Air Quality: 454
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 656
+Tekanan: 93435.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.10 %
+Air Quality: 450
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 671
+Tekanan: 93437.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.00 %
+Air Quality: 448
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 731
+Tekanan: 93430.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.00 %
+Air Quality: 447
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 713
+Tekanan: 93429.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.00 %
+Air Quality: 445
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 703
+Tekanan: 93430.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.60 %
+Air Quality: 448
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 720
+Tekanan: 93431.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.10 %
+Air Quality: 435
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 723
+Tekanan: 93435.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.00 %
+Air Quality: 443
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 677
+Tekanan: 93433.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.20 %
+Air Quality: 437
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 692
+Tekanan: 93434.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.90 %
+Air Quality: 434
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 601
+Tekanan: 93437.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.80 %
+Air Quality: 433
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 566
+Tekanan: 93434.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.70 %
+Air Quality: 441
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 613
+Tekanan: 93431.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.50 %
+Air Quality: 438
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 666
+Tekanan: 93432.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.50 %
+Air Quality: 431
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 693
+Tekanan: 93430.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.10 %
+Air Quality: 420
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 695
+Tekanan: 93432.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.80 %
+Air Quality: 431
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 685
+Tekanan: 93435.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.90 %
+Air Quality: 427
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 680
+Tekanan: 93432.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 62.90 %
+Air Quality: 430
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 653
+Tekanan: 93427.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.70 %
+Air Quality: 416
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 688
+Tekanan: 93430.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 63.00 %
+Air Quality: 426
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 663
+Tekanan: 93429.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.20 %
+Air Quality: 433
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 689
+Tekanan: 93429.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.20 %
+Air Quality: 431
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 727
+Tekanan: 93431.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.80 %
+Air Quality: 424
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 739
+Tekanan: 93435.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.80 %
+Air Quality: 432
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 704
+Tekanan: 93435.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.90 %
+Air Quality: 434
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 733
+Tekanan: 93429.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.00 %
+Air Quality: 429
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 635
+Tekanan: 93434.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.20 %
+Air Quality: 417
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 641
+Tekanan: 93431.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 63.10 %
+Air Quality: 420
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 699
+Tekanan: 93426.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.20 %
+Air Quality: 430
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 682
+Tekanan: 93436.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.10 %
+Air Quality: 423
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 704
+Tekanan: 93427.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.80 %
+Air Quality: 418
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 720
+Tekanan: 93431.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.70 %
+Air Quality: 418
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 722
+Tekanan: 93434.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.90 %
+Air Quality: 421
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 698
+Tekanan: 93431.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.70 %
+Air Quality: 417
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 673
+Tekanan: 93433.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.70 %
+Air Quality: 427
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 646
+Tekanan: 93437.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.70 %
+Air Quality: 426
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 652
+Tekanan: 93433.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.80 %
+Air Quality: 415
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 656
+Tekanan: 93435.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.70 %
+Air Quality: 418
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 651
+Tekanan: 93435.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.60 %
+Air Quality: 414
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 665
+Tekanan: 93432.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.00 %
+Air Quality: 419
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 656
+Tekanan: 93436.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 63.00 %
+Air Quality: 416
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 664
+Tekanan: 93433.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 63.10 %
+Air Quality: 421
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 643
+Tekanan: 93430.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.30 %
+Air Quality: 409
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 640
+Tekanan: 93429.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.20 %
+Air Quality: 416
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 643
+Tekanan: 93422.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 63.40 %
+Air Quality: 421
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 651
+Tekanan: 93432.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.10 %
+Air Quality: 417
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 594
+Tekanan: 93421.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 63.00 %
+Air Quality: 416
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 511
+Tekanan: 93433.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.30 %
+Air Quality: 415
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 598
+Tekanan: 93437.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.20 %
+Air Quality: 418
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 586
+Tekanan: 93426.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.80 %
+Air Quality: 410
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 656
+Tekanan: 93423.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.60 %
+Air Quality: 409
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 720
+Tekanan: 93426.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.10 %
+Air Quality: 419
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 731
+Tekanan: 93433.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.70 %
+Air Quality: 417
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 722
+Tekanan: 93429.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.00 %
+Air Quality: 410
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 734
+Tekanan: 93427.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.00 %
+Air Quality: 411
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 677
+Tekanan: 93434.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.00 %
+Air Quality: 414
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 727
+Tekanan: 93424.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.40 %
+Air Quality: 409
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 576
+Tekanan: 93428.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.90 %
+Air Quality: 407
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 580
+Tekanan: 93424.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.50 %
+Air Quality: 413
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 631
+Tekanan: 93424.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 63.30 %
+Air Quality: 410
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 619
+Tekanan: 93423.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 63.00 %
+Air Quality: 406
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 567
+Tekanan: 93437.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.60 %
+Air Quality: 409
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 624
+Tekanan: 93425.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.50 %
+Air Quality: 402
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 618
+Tekanan: 93427.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.40 %
+Air Quality: 404
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 673
+Tekanan: 93426.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.30 %
+Air Quality: 400
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 698
+Tekanan: 93427.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.20 %
+Air Quality: 404
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 681
+Tekanan: 93430.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.30 %
+Air Quality: 407
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 697
+Tekanan: 93431.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.50 %
+Air Quality: 406
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 691
+Tekanan: 93429.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.40 %
+Air Quality: 404
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 698
+Tekanan: 93424.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.20 %
+Air Quality: 400
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 704
+Tekanan: 93426.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.40 %
+Air Quality: 403
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 737
+Tekanan: 93430.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.50 %
+Air Quality: 401
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 746
+Tekanan: 93427.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.50 %
+Air Quality: 402
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 691
+Tekanan: 93426.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.30 %
+Air Quality: 405
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 656
+Tekanan: 93432.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.40 %
+Air Quality: 400
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 717
+Tekanan: 93429.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.70 %
+Air Quality: 405
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node E ===
+Intensitas Cahaya: 722
+Tekanan: 93424.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.60 %
+Air Quality: 400
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 726
+Tekanan: 93426.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.40 %
+Air Quality: 397
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 745
+Tekanan: 93425.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.30 %
+Air Quality: 400
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 726
+Tekanan: 93427.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.40 %
+Air Quality: 399
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 703
+Tekanan: 93430.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.30 %
+Air Quality: 400
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 703
+Tekanan: 93429.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.30 %
+Air Quality: 400
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 713
+Tekanan: 93427.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.30 %
+Air Quality: 394
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 665
+Tekanan: 93429.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.40 %
+Air Quality: 398
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 656
+Tekanan: 93424.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.30 %
+Air Quality: 394
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 675
+Tekanan: 93426.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.40 %
+Air Quality: 398
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 675
+Tekanan: 93426.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.50 %
+Air Quality: 397
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 731
+Tekanan: 93430.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.70 %
+Air Quality: 395
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 720
+Tekanan: 93431.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.70 %
+Air Quality: 388
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 731
+Tekanan: 93428.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.60 %
+Air Quality: 394
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 647
+Tekanan: 93426.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.50 %
+Air Quality: 402
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 675
+Tekanan: 93420.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.40 %
+Air Quality: 397
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node E ===
+Intensitas Cahaya: 698
+Tekanan: 93428.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 62.50 %
+Air Quality: 394
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 671
+Tekanan: 93424.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.60 %
+Air Quality: 391
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 752
+Tekanan: 93428.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 62.70 %
+Air Quality: 390
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 739
+Tekanan: 93428.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.90 %
+Air Quality: 390
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 614
+Tekanan: 93428.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 62.60 %
+Air Quality: 390
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 737
+Tekanan: 93428.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 62.70 %
+Air Quality: 396
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 730
+Tekanan: 93425.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 62.80 %
+Air Quality: 400
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 721
+Tekanan: 93432.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 63.00 %
+Air Quality: 384
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 725
+Tekanan: 93429.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.30 °C
+Kelembapan: 62.80 %
+Air Quality: 400
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 733
+Tekanan: 93428.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.70 %
+Air Quality: 397
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 712
+Tekanan: 93428.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 64.00 %
+Air Quality: 403
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 730
+Tekanan: 93422.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 63.40 %
+Air Quality: 384
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 723
+Tekanan: 93425.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.80 %
+Air Quality: 395
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 741
+Tekanan: 93429.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.50 %
+Air Quality: 391
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node E ===
+Intensitas Cahaya: 2091
+Tekanan: 93426.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.40 °C
+Kelembapan: 62.50 %
+Air Quality: 394
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 658
+Tekanan: 93423.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.70 %
+Air Quality: 394
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 2657
+Tekanan: 93416.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.50 %
+Air Quality: 393
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 73
+Tekanan: 93419.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.50 °C
+Kelembapan: 62.50 %
+Air Quality: 395
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 848
+Tekanan: 93418.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 23.60 °C
+Kelembapan: 64.40 %
+Air Quality: 410
+=======================
+

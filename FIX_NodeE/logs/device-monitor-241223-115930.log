@@ -1,0 +1,920 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+Data berhasil dikirim
+====================
+Pressure: 93454.00
+Intensitas Cahaya: 1111
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93453.00
+Intensitas Cahaya: 1217
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93460.00
+Intensitas Cahaya: 1117
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93458.00
+Intensitas Cahaya: 1071
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93450.00
+Intensitas Cahaya: 1090
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93457.00
+Intensitas Cahaya: 1099
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93454.00
+Intensitas Cahaya: 1171
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93453.00
+Intensitas Cahaya: 1206
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93455.00
+Intensitas Cahaya: 1294
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93454.00
+Intensitas Cahaya: 1357
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93457.00
+Intensitas Cahaya: 1301
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93454.00
+Intensitas Cahaya: 1255
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93451.00
+Intensitas Cahaya: 1042
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93453.00
+Intensitas Cahaya: 1042
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93455.00
+Intensitas Cahaya: 963
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93453.00
+Intensitas Cahaya: 1051
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93456.00
+Intensitas Cahaya: 997
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93447.00
+Intensitas Cahaya: 929
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93450.00
+Intensitas Cahaya: 927
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93447.00
+Intensitas Cahaya: 971
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93450.00
+Intensitas Cahaya: 833
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93447.00
+Intensitas Cahaya: 855
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93446.00
+Intensitas Cahaya: 858
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93444.00
+Intensitas Cahaya: 903
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93446.00
+Intensitas Cahaya: 864
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93447.00
+Intensitas Cahaya: 858
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93449.00
+Intensitas Cahaya: 848
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93446.00
+Intensitas Cahaya: 852
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93447.00
+Intensitas Cahaya: 830
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93437.00
+Intensitas Cahaya: 829
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93436.00
+Intensitas Cahaya: 875
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93443.00
+Intensitas Cahaya: 872
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93441.00
+Intensitas Cahaya: 945
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93446.00
+Intensitas Cahaya: 942
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93446.00
+Intensitas Cahaya: 941
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93443.00
+Intensitas Cahaya: 947
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93442.00
+Intensitas Cahaya: 944
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93447.00
+Intensitas Cahaya: 974
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93450.00
+Intensitas Cahaya: 971
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93435.00
+Intensitas Cahaya: 1073
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93435.00
+Intensitas Cahaya: 990
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93436.00
+Intensitas Cahaya: 1117
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93439.00
+Intensitas Cahaya: 1023
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93442.00
+Intensitas Cahaya: 1008
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93440.00
+Intensitas Cahaya: 1019
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93440.00
+Intensitas Cahaya: 1003
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93444.00
+Intensitas Cahaya: 983
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93443.00
+Intensitas Cahaya: 976
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93443.00
+Intensitas Cahaya: 993
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93435.00
+Intensitas Cahaya: 971
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93434.00
+Intensitas Cahaya: 949
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93432.00
+Intensitas Cahaya: 926
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93437.00
+Intensitas Cahaya: 1010
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93437.00
+Intensitas Cahaya: 1114
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93440.00
+Intensitas Cahaya: 1099
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93436.00
+Intensitas Cahaya: 999
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93436.00
+Intensitas Cahaya: 1003
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93441.00
+Intensitas Cahaya: 1023
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93436.00
+Intensitas Cahaya: 1033
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93431.00
+Intensitas Cahaya: 1089
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93436.00
+Intensitas Cahaya: 1038
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93427.00
+Intensitas Cahaya: 1094
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93421.00
+Intensitas Cahaya: 1140
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93424.00
+Intensitas Cahaya: 1158
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93429.00
+Intensitas Cahaya: 1069
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93424.00
+Intensitas Cahaya: 1055
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93414.00
+Intensitas Cahaya: 1084
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93426.00
+Intensitas Cahaya: 1021
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93421.00
+Intensitas Cahaya: 1041
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93424.00
+Intensitas Cahaya: 1031
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93423.00
+Intensitas Cahaya: 1088
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93417.00
+Intensitas Cahaya: 1132
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93421.00
+Intensitas Cahaya: 1090
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93419.00
+Intensitas Cahaya: 1064
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93419.00
+Intensitas Cahaya: 1076
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93418.00
+Intensitas Cahaya: 1067
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93420.00
+Intensitas Cahaya: 1088
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93417.00
+Intensitas Cahaya: 1085
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93416.00
+Intensitas Cahaya: 1087
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93411.00
+Intensitas Cahaya: 1165
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93410.00
+Intensitas Cahaya: 1043
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93403.00
+Intensitas Cahaya: 1046
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93414.00
+Intensitas Cahaya: 1034
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93412.00
+Intensitas Cahaya: 1054
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93409.00
+Intensitas Cahaya: 1007
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93407.00
+Intensitas Cahaya: 1013
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93407.00
+Intensitas Cahaya: 1090
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93408.00
+Intensitas Cahaya: 1081
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93414.00
+Intensitas Cahaya: 1142
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93412.00
+Intensitas Cahaya: 1023
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93404.00
+Intensitas Cahaya: 1023
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93401.00
+Intensitas Cahaya: 1070
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93403.00
+Intensitas Cahaya: 1106
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93399.00
+Intensitas Cahaya: 1014
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93404.00
+Intensitas Cahaya: 1063
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93400.00
+Intensitas Cahaya: 1083
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93396.00
+Intensitas Cahaya: 1062
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93391.00
+Intensitas Cahaya: 1098
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93402.00
+Intensitas Cahaya: 1065
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93400.00
+Intensitas Cahaya: 1117
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93392.00
+Intensitas Cahaya: 1058
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93395.00
+Intensitas Cahaya: 1043
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93399.00
+Intensitas Cahaya: 1078
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93397.00
+Intensitas Cahaya: 1074
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93398.00
+Intensitas Cahaya: 1023
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93397.00
+Intensitas Cahaya: 1056
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93393.00
+Intensitas Cahaya: 1104
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93399.00
+Intensitas Cahaya: 1127
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93397.00
+Intensitas Cahaya: 1011
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93401.00
+Intensitas Cahaya: 1119
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93399.00
+Intensitas Cahaya: 1066
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93397.00
+Intensitas Cahaya: 1081
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93395.00
+Intensitas Cahaya: 1163
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93393.00
+Intensitas Cahaya: 1092
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93395.00
+Intensitas Cahaya: 1129
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93395.00
+Intensitas Cahaya: 1143
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93391.00
+Intensitas Cahaya: 1205
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93397.00
+Intensitas Cahaya: 1219
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93393.00
+Intensitas Cahaya: 1171
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93400.00
+Intensitas Cahaya: 1137
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93393.00
+Intensitas Cahaya: 1107
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93396.00
+Intensitas Cahaya: 1087
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93395.00
+Intensitas Cahaya: 1089
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93391.00
+Intensitas Cahaya: 1105
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93390.00
+Intensitas Cahaya: 1135
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93385.00
+Intensitas Cahaya: 1130
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93382.00
+Intensitas Cahaya: 1099
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93383.00
+Intensitas Cahaya: 1090
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93389.00
+Intensitas Cahaya: 1104
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93380.00
+Intensitas Cahaya: 1023
+====================
+
+Status pengiriman: Berhasil

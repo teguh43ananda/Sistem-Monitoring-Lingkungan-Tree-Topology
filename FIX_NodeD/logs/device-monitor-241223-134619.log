@@ -1,0 +1,1203 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+====================
+Temperature: 25.00
+Humidity: 64.80
+Air Quality: 733
+====================
+
+Data send status: Fail
+====================
+Temperature: 25.10
+Humidity: 64.10
+Air Quality: 567
+====================
+
+Data send status: Fail
+====================
+Temperature: 25.20
+Humidity: 64.20
+Air Quality: 492
+====================
+
+Data send status: Fail
+====================
+Temperature: 25.40
+Humidity: 64.90
+Air Quality: 464
+====================
+
+Data send status: Fail
+====================
+Temperature: 25.50
+Humidity: 63.90
+Air Quality: 434
+====================
+
+Data send status: Fail
+====================
+Temperature: 25.60
+Humidity: 63.60
+Air Quality: 423
+====================
+
+Data send status: Fail
+====================
+Temperature: 25.80
+Humidity: 63.30
+Air Quality: 402
+====================
+
+Data send status: Fail
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+====================
+Temperature: 25.80
+Humidity: 63.60
+Air Quality: 404
+====================
+
+Data send status: Fail
+====================
+Temperature: 25.90
+Humidity: 63.00
+Air Quality: 409
+====================
+
+Data send status: Fail
+====================
+Temperature: 25.90
+Humidity: 62.60
+Air Quality: 395
+====================
+
+Data send status: Fail
+====================
+Temperature: 25.90
+Humidity: 62.60
+Air Quality: 397
+====================
+
+Data send status: Fail
+====================
+Temperature: 26.00
+Humidity: 62.70
+Air Quality: 391
+====================
+
+Data send status: Fail
+====================
+Temperature: 26.10
+Humidity: 62.40
+Air Quality: 390
+====================
+
+Data send status: Success
+====================
+Temperature: 26.10
+Humidity: 62.20
+Air Quality: 386
+====================
+
+Data send status: Success
+====================
+Temperature: 26.10
+Humidity: 62.00
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 26.20
+Humidity: 63.50
+Air Quality: 390
+====================
+
+Data send status: Success
+====================
+Temperature: 26.30
+Humidity: 62.50
+Air Quality: 385
+====================
+
+Data send status: Success
+====================
+Temperature: 26.30
+Humidity: 62.00
+Air Quality: 388
+====================
+
+Data send status: Fail
+====================
+Temperature: 26.30
+Humidity: 61.80
+Air Quality: 387
+====================
+
+Data send status: Success
+====================
+Temperature: 26.30
+Humidity: 61.60
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 26.30
+Humidity: 61.70
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 26.30
+Humidity: 61.60
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 26.40
+Humidity: 61.60
+Air Quality: 386
+====================
+
+Data send status: Success
+====================
+Temperature: 26.40
+Humidity: 61.30
+Air Quality: 382
+====================
+
+Data send status: Success
+====================
+Temperature: 26.50
+Humidity: 61.30
+Air Quality: 383
+====================
+
+Data send status: Success
+====================
+Temperature: 26.50
+Humidity: 61.20
+Air Quality: 386
+====================
+
+Data send status: Success
+====================
+Temperature: 26.50
+Humidity: 61.50
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 26.50
+Humidity: 61.40
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 26.50
+Humidity: 61.30
+Air Quality: 385
+====================
+
+Data send status: Success
+====================
+Temperature: 26.60
+Humidity: 61.10
+Air Quality: 387
+====================
+
+Data send status: Success
+====================
+Temperature: 26.60
+Humidity: 60.80
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 26.70
+Humidity: 60.70
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 26.60
+Humidity: 60.60
+Air Quality: 386
+====================
+
+Data send status: Success
+====================
+Temperature: 26.70
+Humidity: 60.80
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 26.70
+Humidity: 60.50
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 26.70
+Humidity: 60.60
+Air Quality: 387
+====================
+
+Data send status: Success
+====================
+Temperature: 26.80
+Humidity: 60.20
+Air Quality: 389
+====================
+
+Data send status: Success
+====================
+Temperature: 26.80
+Humidity: 60.30
+Air Quality: 385
+====================
+
+Data send status: Success
+====================
+Temperature: 26.70
+Humidity: 60.10
+Air Quality: 387
+====================
+
+Data send status: Success
+====================
+Temperature: 26.80
+Humidity: 60.00
+Air Quality: 382
+====================
+
+Data send status: Success
+====================
+Temperature: 26.70
+Humidity: 60.20
+Air Quality: 379
+====================
+
+Data send status: Success
+====================
+Temperature: 26.80
+Humidity: 60.10
+Air Quality: 379
+====================
+
+Data send status: Success
+====================
+Temperature: 26.70
+Humidity: 59.90
+Air Quality: 386
+====================
+
+Data send status: Success
+====================
+Temperature: 26.80
+Humidity: 59.90
+Air Quality: 385
+====================
+
+Data send status: Success
+====================
+Temperature: 26.90
+Humidity: 59.70
+Air Quality: 388
+====================
+
+Data send status: Success
+====================
+Temperature: 26.80
+Humidity: 59.50
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 26.80
+Humidity: 59.80
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 27.00
+Humidity: 60.20
+Air Quality: 383
+====================
+
+Data send status: Success
+====================
+Temperature: 27.00
+Humidity: 59.40
+Air Quality: 389
+====================
+
+Data send status: Success
+====================
+Temperature: 27.00
+Humidity: 59.40
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 26.90
+Humidity: 59.40
+Air Quality: 387
+====================
+
+Data send status: Success
+====================
+Temperature: 26.90
+Humidity: 59.00
+Air Quality: 385
+====================
+
+Data send status: Success
+====================
+Temperature: 26.90
+Humidity: 59.70
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 26.80
+Humidity: 59.20
+Air Quality: 392
+====================
+
+Data send status: Success
+====================
+Temperature: 26.90
+Humidity: 59.40
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 26.80
+Humidity: 59.40
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 26.90
+Humidity: 60.30
+Air Quality: 385
+====================
+
+Data send status: Success
+====================
+Temperature: 26.80
+Humidity: 59.70
+Air Quality: 385
+====================
+
+Data send status: Success
+====================
+Temperature: 27.00
+Humidity: 60.10
+Air Quality: 386
+====================
+
+Data send status: Success
+====================
+Temperature: 27.30
+Humidity: 58.60
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 27.70
+Humidity: 58.20
+Air Quality: 383
+====================
+
+Data send status: Success
+====================
+Temperature: 27.90
+Humidity: 58.20
+Air Quality: 380
+====================
+
+Data send status: Success
+====================
+Temperature: 27.90
+Humidity: 57.40
+Air Quality: 389
+====================
+
+Data send status: Success
+====================
+Temperature: 27.90
+Humidity: 57.50
+Air Quality: 391
+====================
+
+Data send status: Success
+====================
+Temperature: 27.90
+Humidity: 57.30
+Air Quality: 388
+====================
+
+Data send status: Success
+====================
+Temperature: 27.70
+Humidity: 58.10
+Air Quality: 383
+====================
+
+Data send status: Success
+====================
+Temperature: 27.60
+Humidity: 57.90
+Air Quality: 385
+====================
+
+Data send status: Success
+====================
+Temperature: 27.50
+Humidity: 58.30
+Air Quality: 389
+====================
+
+Data send status: Success
+====================
+Temperature: 27.40
+Humidity: 59.30
+Air Quality: 385
+====================
+
+Data send status: Success
+====================
+Temperature: 27.40
+Humidity: 57.90
+Air Quality: 382
+====================
+
+Data send status: Success
+====================
+Temperature: 27.40
+Humidity: 58.30
+Air Quality: 385
+====================
+
+Data send status: Success
+====================
+Temperature: 27.40
+Humidity: 58.20
+Air Quality: 382
+====================
+
+Data send status: Success
+====================
+Temperature: 27.30
+Humidity: 58.50
+Air Quality: 385
+====================
+
+Data send status: Success
+====================
+Temperature: 27.40
+Humidity: 57.50
+Air Quality: 381
+====================
+
+Data send status: Success
+====================
+Temperature: 27.30
+Humidity: 58.30
+Air Quality: 386
+====================
+
+Data send status: Success
+====================
+Temperature: 27.30
+Humidity: 58.10
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 27.20
+Humidity: 58.00
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 27.10
+Humidity: 58.00
+Air Quality: 388
+====================
+
+Data send status: Success
+====================
+Temperature: 27.20
+Humidity: 58.40
+Air Quality: 386
+====================
+
+Data send status: Success
+====================
+Temperature: 27.10
+Humidity: 58.10
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 27.00
+Humidity: 58.50
+Air Quality: 385
+====================
+
+Data send status: Success
+====================
+Temperature: 27.00
+Humidity: 58.50
+Air Quality: 386
+====================
+
+Data send status: Success
+====================
+Temperature: 27.00
+Humidity: 58.80
+Air Quality: 386
+====================
+
+Data send status: Success
+====================
+Temperature: 27.00
+Humidity: 59.80
+Air Quality: 383
+====================
+
+Data send status: Success
+====================
+Temperature: 27.00
+Humidity: 58.80
+Air Quality: 389
+====================
+
+Data send status: Success
+====================
+Temperature: 26.90
+Humidity: 59.80
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 26.90
+Humidity: 58.70
+Air Quality: 388
+====================
+
+Data send status: Success
+====================
+Temperature: 27.00
+Humidity: 58.30
+Air Quality: 383
+====================
+
+Data send status: Success
+====================
+Temperature: 27.00
+Humidity: 58.70
+Air Quality: 391
+====================
+
+Data send status: Success
+====================
+Temperature: 27.00
+Humidity: 58.30
+Air Quality: 388
+====================
+
+Data send status: Success
+====================
+Temperature: 26.90
+Humidity: 58.20
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 26.90
+Humidity: 58.20
+Air Quality: 383
+====================
+
+Data send status: Success
+====================
+Temperature: 26.90
+Humidity: 59.40
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 27.00
+Humidity: 58.70
+Air Quality: 384
+====================
+
+Data send status: Success
+====================
+Temperature: 27.00
+Humidity: 58.20
+Air Quality: 386
+====================
+
+Data send status: Success
+====================
+Temperature: 26.90
+Humidity: 58.80
+Air Quality: 387
+====================
+
+Data send status: Success
+====================
+Temperature: 26.80
+Humidity: 58.60
+Air Quality: 386
+====================
+
+Data send status: Success
+====================
+Temperature: 26.70
+Humidity: 58.40
+Air Quality: 388
+====================
+
+Data send status: Success
+====================
+Temperature: 26.70
+Humidity: 58.60
+Air Quality: 385
+====================
+
+Data send status: Success
+====================
+Temperature: 26.70
+Humidity: 58.90
+Air Quality: 394
+====================
+
+Data send status: Success
+====================
+Temperature: 26.60
+Humidity: 59.20
+Air Quality: 390
+====================
+
+Data send status: Success
+====================
+Temperature: 26.70
+Humidity: 59.90
+Air Quality: 393
+====================
+
+Data send status: Success
+====================
+Temperature: 26.70
+Humidity: 59.20
+Air Quality: 390
+====================
+
+Data send status: Success
+====================
+Temperature: 26.70
+Humidity: 59.50
+Air Quality: 390
+====================
+
+Data send status: Success
+====================
+Temperature: 26.70
+Humidity: 59.50
+Air Quality: 397
+====================
+
+Data send status: Success
+====================
+Temperature: 26.70
+Humidity: 59.20
+Air Quality: 400
+====================
+
+Data send status: Success
+====================
+Temperature: 26.80
+Humidity: 59.00
+Air Quality: 394
+====================
+
+Data send status: Success
+====================
+Temperature: 26.70
+Humidity: 59.10
+Air Quality: 400
+====================
+
+Data send status: Success
+====================
+Temperature: 26.70
+Humidity: 58.80
+Air Quality: 398
+====================
+
+Data send status: Success
+====================
+Temperature: 26.70
+Humidity: 59.30
+Air Quality: 397
+====================
+
+Data send status: Success
+====================
+Temperature: 26.60
+Humidity: 60.50
+Air Quality: 400
+====================
+
+Data send status: Success
+====================
+Temperature: 26.70
+Humidity: 60.70
+Air Quality: 398
+====================
+
+Data send status: Success
+====================
+Temperature: 26.80
+Humidity: 59.50
+Air Quality: 400
+====================
+
+Data send status: Success
+====================
+Temperature: 26.80
+Humidity: 58.90
+Air Quality: 395
+====================
+
+Data send status: Success
+====================
+Temperature: 26.80
+Humidity: 59.20
+Air Quality: 399
+====================
+
+Data send status: Success
+====================
+Temperature: 26.80
+Humidity: 59.30
+Air Quality: 400
+====================
+
+Data send status: Success
+====================
+Temperature: 26.80
+Humidity: 58.90
+Air Quality: 398
+====================
+
+Data send status: Success
+====================
+Temperature: 26.80
+Humidity: 59.60
+Air Quality: 400
+====================
+
+Data send status: Success
+====================
+Temperature: 26.90
+Humidity: 58.80
+Air Quality: 399
+====================
+
+Data send status: Success
+====================
+Temperature: 26.90
+Humidity: 58.60
+Air Quality: 397
+====================
+
+Data send status: Success
+====================
+Temperature: 26.80
+Humidity: 59.60
+Air Quality: 400
+====================
+
+Data send status: Success
+====================
+Temperature: 26.90
+Humidity: 60.70
+Air Quality: 400
+====================
+
+Data send status: Success
+====================
+Temperature: 27.00
+Humidity: 59.60
+Air Quality: 402
+====================
+
+Data send status: Success
+====================
+Temperature: 27.30
+Humidity: 58.90
+Air Quality: 398
+====================
+
+Data send status: Success
+====================
+Temperature: 27.80
+Humidity: 56.90
+Air Quality: 395
+====================
+
+Data send status: Success
+====================
+Temperature: 27.90
+Humidity: 56.60
+Air Quality: 400
+====================
+
+Data send status: Success
+====================
+Temperature: 28.00
+Humidity: 57.10
+Air Quality: 401
+====================
+
+Data send status: Success
+====================
+Temperature: 28.00
+Humidity: 57.30
+Air Quality: 402
+====================
+
+Data send status: Success
+====================
+Temperature: 28.00
+Humidity: 56.40
+Air Quality: 402
+====================
+
+Data send status: Success
+====================
+Temperature: 28.00
+Humidity: 57.20
+Air Quality: 400
+====================
+
+Data send status: Success
+====================
+Temperature: 28.00
+Humidity: 57.20
+Air Quality: 400
+====================
+
+Data send status: Success
+====================
+Temperature: 28.00
+Humidity: 57.10
+Air Quality: 403
+====================
+
+Data send status: Success
+====================
+Temperature: 28.00
+Humidity: 56.70
+Air Quality: 400
+====================
+
+Data send status: Success
+====================
+Temperature: 28.00
+Humidity: 56.00
+Air Quality: 400
+====================
+
+Data send status: Success
+====================
+Temperature: 28.00
+Humidity: 56.70
+Air Quality: 400
+====================
+
+Data send status: Success
+====================
+Temperature: 28.10
+Humidity: 56.40
+Air Quality: 404
+====================
+
+Data send status: Success
+====================
+Temperature: 28.10
+Humidity: 56.50
+Air Quality: 407
+====================
+
+Data send status: Success
+====================
+Temperature: 28.10
+Humidity: 56.10
+Air Quality: 405
+====================
+
+Data send status: Success
+====================
+Temperature: 28.10
+Humidity: 56.00
+Air Quality: 406
+====================
+
+Data send status: Success
+====================
+Temperature: 28.00
+Humidity: 55.80
+Air Quality: 405
+====================
+
+Data send status: Success
+====================
+Temperature: 28.20
+Humidity: 55.30
+Air Quality: 402
+====================
+
+Data send status: Success
+====================
+Temperature: 28.30
+Humidity: 55.40
+Air Quality: 403
+====================
+
+Data send status: Success
+====================
+Temperature: 28.30
+Humidity: 56.80
+Air Quality: 405
+====================
+
+Data send status: Success
+====================
+Temperature: 28.30
+Humidity: 55.70
+Air Quality: 409
+====================
+
+Data send status: Success
+====================
+Temperature: 28.30
+Humidity: 56.20
+Air Quality: 406
+====================
+
+Data send status: Success
+====================
+Temperature: 28.30
+Humidity: 56.00
+Air Quality: 406
+====================
+
+Data send status: Success
+====================
+Temperature: 28.10
+Humidity: 55.50
+Air Quality: 402
+====================
+
+Data send status: Success
+====================
+Temperature: 28.20
+Humidity: 55.50
+Air Quality: 403
+====================
+
+Data send status: Success
+====================
+Temperature: 28.10
+Humidity: 55.80
+Air Quality: 400
+====================
+
+Data send status: Success
+====================
+Temperature: 28.10
+Humidity: 55.70
+Air Quality: 401
+====================
+
+Data send status: Success
+====================
+Temperature: 28.10
+Humidity: 56.10
+Air Quality: 400
+====================
+
+Data send status: Success
+====================
+Temperature: 28.20
+Humidity: 55.80
+Air Quality: 404
+====================
+
+Data send status: Success
+====================
+Temperature: 28.10
+Humidity: 55.90
+Air Quality: 400
+====================
+
+Data send status: Success
+====================
+Temperature: 28.00
+Humidity: 55.20
+Air Quality: 401
+====================
+
+Data send status: Success
+====================
+Temperature: 28.00
+Humidity: 56.60
+Air Quality: 405
+====================
+
+Data send status: Success
+====================
+Temperature: 27.90
+Humidity: 57.20
+Air Quality: 406
+====================
+
+Data send status: Success
+====================
+Temperature: 27.90
+Humidity: 57.20
+Air Quality: 414
+====================
+
+Data send status: Success
+====================
+Temperature: 28.00
+Humidity: 56.30
+Air Quality: 408
+====================
+
+Data send status: Success
+====================
+Temperature: 28.10
+Humidity: 57.00
+Air Quality: 410
+====================
+
+Data send status: Success
+====================
+Temperature: 28.00
+Humidity: 55.90
+Air Quality: 414
+====================
+
+Data send status: Success
+====================
+Temperature: 28.00
+Humidity: 55.80
+Air Quality: 409
+====================
+
+Data send status: Success
+====================
+Temperature: 28.00
+Humidity: 55.80
+Air Quality: 411
+====================
+
+Data send status: Success
+====================
+Temperature: 27.90
+Humidity: 55.80
+Air Quality: 406
+====================
+
+Data send status: Success
+====================
+Temperature: 27.90
+Humidity: 56.00
+Air Quality: 406
+====================
+
+Data send status: Success
+====================
+Temperature: 27.80
+Humidity: 56.30
+Air Quality: 415
+====================
+
+Data send status: Success
+====================
+Temperature: 27.70
+Humidity: 56.50
+Air Quality: 405
+====================
+
+Data send status: Success
+====================
+Temperature: 27.50
+Humidity: 56.90
+Air Quality: 403
+====================
+
+Data send status: Success
+====================
+Temperature: 27.40
+Humidity: 57.20
+Air Quality: 410
+====================
+
+Data send status: Success
+====================
+Temperature: 27.50
+Humidity: 57.00
+Air Quality: 406
+====================
+
+Data send status: Success

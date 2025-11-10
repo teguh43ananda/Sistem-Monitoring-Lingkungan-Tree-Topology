@@ -1,0 +1,42 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+Menghubungkan ke WiFi...
+.............
+WiFi terhubung.
+ESP-NOW siap menerima data.
+Konfigurasi Firebase selesai.
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 33 33 DF 41 9A 99 5B 42 22 01 00 00 0E 03 00 00 00 9A B6 47 
+Data dari Node B diterima.
+Mengirim data Node B ke Firebase...
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 33 33 DF 41 9A 99 5B 42 22 01 00 00 92 02 00 00 00 9B B6 47 
+Data dari Node B diterima.
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node B ke Firebase...
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node B ke Firebase...
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node B ke Firebase...
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 33 33 DF 41 66 66 5A 42 1F 01 00 00 FB 02 00 00 00 9C B6 47 
+Data dari Node B diterima.
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 33 33 DF 41 66 66 5A 42 1F 01 00 00 FB 02 00 00 00 9C B6 47 
+Data dari Node B diterima.
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node B ke Firebase...
+Gagal mengirim data Node B ke Firebase.
+Mengirim data Node B ke Firebase...

@@ -1,0 +1,2520 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+ESP-NOW siap menerima data.
+Konfigurasi Firebase selesai.
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 00 00 E0 41 00 00 5C 42 D1 02 00 00 29 05 00 00 00 72 B6 47 
+Data dari Node C diterima.
+Data diterima dari: D0:EF:76:5B:A4:94, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 9A 99 E1 41 33 33 5D 42 92 01 00 00 9B 04 00 00 80 22 B6 47 
+Data dari Node B diterima.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[  4352][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[  4415][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[  4480][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[  4551][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[  4615][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[  5723][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[  5795][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[  5860][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[  5938][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[  6007][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[  8115][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[  8187][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[  8255][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[  8316][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[  8384][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[  9650][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[  9710][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[  9775][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[  9853][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[  9926][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 12047][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 12111][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 12173][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 12243][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 12303][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 13416][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 13490][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 13555][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 13623][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 13683][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 15796][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 15876][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 15951][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 16027][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 16099][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 17216][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 17283][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 17352][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 17415][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 17496][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 19631][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 19695][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 19755][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 19816][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 19875][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 20996][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 21055][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 21117][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 21185][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 21253][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 23577][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 23643][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 23707][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 23772][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 23832][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 24958][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 25019][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 25088][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 25152][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 25213][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 27335][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 27403][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 27487][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 27551][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 33328][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 34452][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 34516][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 34576][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 34635][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 34696][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 36804][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 36881][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 36965][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 37027][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 37087][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 38227][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 38291][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 38352][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 38412][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 38480][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 40596][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 40659][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 40732][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 40804][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 40868][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 41988][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 42048][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 42116][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 42188][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 42249][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 44364][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 44428][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 44500][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 44562][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 44624][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 45744][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 45803][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 45888][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 45948][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 46008][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 48360][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 48436][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 48496][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 48556][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 48628][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 49735][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 49796][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 49856][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 49916][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 49977][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 52088][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 52156][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 52241][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 52314][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 52385][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 53512][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 53580][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 53640][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 53708][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 53768][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 55888][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 55965][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 56029][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 56093][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 56161][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 57284][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 57363][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 57432][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 57501][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 57568][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 59689][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 59759][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 59831][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 59892][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 59958][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 61068][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 61136][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 61213][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 61292][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 61356][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 63469][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 63536][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 63600][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 63672][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 63736][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 64849][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 64925][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 65008][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 65073][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 65138][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 67249][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 67322][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 67388][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 67449][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 67513][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 68628][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 68692][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 68753][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 68817][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 68877][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 70997][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 71064][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 71125][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 71197][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 71260][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 72376][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 72444][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 72508][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 72569][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 72632][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 74753][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 74813][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 74885][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 74945][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 75013][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 76129][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 76193][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 76257][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 76319][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 76378][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 78498][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 78561][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 78622][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 78693][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 78752][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 79868][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 79935][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 80309][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 80377][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 80445][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 82569][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 82632][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 82693][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 82765][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 82837][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 83969][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 84030][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 84094][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 84153][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 84217][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 86347][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 86413][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 86477][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 86546][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 86617][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 87750][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 87819][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 87893][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 87957][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 88025][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 90137][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 90213][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 90289][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 90356][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 90417][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 91529][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 91601][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 91661][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 91729][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 91788][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 93898][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 93970][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 94037][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 94106][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 94182][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 95290][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 95353][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 95417][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 95493][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 95553][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[ 97677][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 97750][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 97817][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 97878][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 97941][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[ 99049][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 99130][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 99193][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 99253][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[ 99330][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[101456][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[101519][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[101579][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[101651][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[101719][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[102828][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[102899][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[102960][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[103027][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[103104][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[105227][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[105295][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[105355][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[105420][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[105483][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[106595][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[106659][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[106728][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[106788][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[106848][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[108967][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[109036][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[109101][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[109164][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[109227][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[110349][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[110412][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[110475][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[110536][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[110600][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[112717][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[112790][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[112856][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[112919][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[112984][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[114102][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[114187][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[114309][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[114380][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[114444][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[116560][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[116632][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[116696][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[116763][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[116824][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[117931][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[117995][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[118061][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[118120][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[118180][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[120315][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[120384][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[120450][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[120520][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[120580][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[121883][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[121970][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[122032][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[122095][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[122164][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[124285][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[124351][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[124424][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[124492][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[124752][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[126186][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[126256][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[126316][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[126388][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[126447][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[128561][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[128641][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[128716][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[128780][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[128845][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[129971][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[130041][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[130100][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[130168][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[130233][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[132348][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[132412][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[132476][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[132539][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[132596][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[133709][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[133784][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[133856][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[133920][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[133980][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[136220][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[136288][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[136353][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[136416][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[136488][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[137601][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[137672][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[137733][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[137796][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[137863][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[140020][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[140080][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[140144][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[140205][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[140264][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[141396][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[141469][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[141533][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[141597][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[141664][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[143789][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[143852][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[143917][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[143980][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[144041][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[145178][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[145244][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[145308][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[145372][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[145452][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[147561][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[147620][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[147680][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[147745][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[147813][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[149124][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[149189][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[149249][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[149329][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[149400][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[151520][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[151596][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[151661][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[151725][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[151789][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[152909][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[152984][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[153053][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[153117][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[153181][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...
+[155309][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[155375][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[155441][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[155500][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[155568][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node B ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node B.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+[156682][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[156753][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[156824][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[156889][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+[156952][E][WiFiClientImpl.h:347] tcpConnect(): connect on fd 48, errno: 104, "Connection reset by peer"
+> ERROR.mUpdateEngine: Error writing to basic client.
+> WARN.mRunUntil: Terminating with write error.
+> ERROR.mConnectSSL: Failed to initlalize the SSL layer.
+> ERROR.mConnectSSL: Unknown error code.
+Gagal mengirim data Node C ke Firebase.
+WiFi terputus.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node B ke Firebase...

@@ -1,0 +1,40 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+ESP-NOW siap menerima data.
+Konfigurasi Firebase selesai.
+Data diterima dari: 94:B5:55:F4:97:FC, panjang data: 20
+Panjang data yang diharapkan: 20
+Data mentah: 66 66 C6 41 00 00 6C 42 87 01 00 00 2D 06 00 00 80 78 B6 47 
+Data dari Node C diterima.
+Menghubungkan ke WiFi...
+..
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+Gagal mengirim data Node C ke Firebase.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+> ERROR.mUpdateEngine: Error writing to basic client.
+> ERROR.connected: Not connected because write error is set.
+> ERROR.connected: SSL Write error
+> ERROR.available: SSL engine failed to update.
+Gagal mengirim data Node C ke Firebase.
+WiFi sudah diputuskan setelah pengiriman data Node C.
+Menghubungkan ke WiFi...
+.
+WiFi terhubung.
+Mengirim data Node C ke Firebase...
+> ERROR.mUpdateEngine: Error writing to basic client.
+> ERROR.connected: Not connected because write error is set.
+> ERROR.connected: SSL Write error
+> ERROR.available: SSL engine failed to update.

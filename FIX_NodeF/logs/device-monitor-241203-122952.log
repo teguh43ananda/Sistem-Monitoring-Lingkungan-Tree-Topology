@@ -1,0 +1,1690 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+Data berhasil dikirim
+====================
+Pressure: 93143.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93141.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93143.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93139.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93142.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93151.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93152.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93143.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93147.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93142.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93143.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93143.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93145.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93147.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93151.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93145.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93139.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93151.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93144.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93147.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93141.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93140.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93143.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93140.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93143.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93145.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93143.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93143.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93146.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93144.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93147.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93140.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93144.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93139.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93141.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93144.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93140.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93139.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93145.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93152.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93144.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93144.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93141.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93145.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93139.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93140.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93145.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93144.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93140.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93140.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93142.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93134.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93141.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93135.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93135.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93133.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93136.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93134.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93135.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93142.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93146.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93134.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93141.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93146.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93140.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93135.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93144.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93143.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93141.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93142.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93142.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93146.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93140.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93146.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93141.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93136.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93152.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93144.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93143.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93151.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93145.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93140.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93146.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93145.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93144.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93144.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93144.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93147.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93143.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93139.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93135.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93142.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93142.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93145.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93135.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93142.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93146.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93141.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93135.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93133.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93141.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93142.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93134.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93134.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93132.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93136.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93141.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93140.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93140.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93133.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93141.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93135.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93135.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93133.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93144.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93142.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93144.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93131.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93134.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93140.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93145.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93135.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93145.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93135.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93130.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93144.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93142.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93136.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93133.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93140.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93139.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93139.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93139.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93135.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93136.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93144.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93139.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93136.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93143.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93135.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93140.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93151.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93140.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93144.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93136.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93142.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93136.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93140.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93139.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93142.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93139.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93145.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93143.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93143.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93132.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93138.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93141.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93139.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93139.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93143.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93137.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93140.00
+Temperate: nan
+Humidity: nan
+====================
+
+Status pengiriman: Berhasil

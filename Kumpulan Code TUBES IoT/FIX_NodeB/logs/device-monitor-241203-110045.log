@@ -1,0 +1,236 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+ESP-NOW Receiver dan Sender Siap!
+����������������������������������������������������������������itas Cahaya: 1372
+Tekanan: 93492.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1373
+Tekanan: 93501.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1279
+Tekanan: 93491.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1299
+Tekanan: 93503.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1294
+Tekanan: 93499.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1361
+Tekanan: 93501.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1457
+Tekanan: 93500.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1508
+Tekanan: 93498.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1410
+Tekanan: 93501.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1420
+Tekanan: 93498.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1429
+Tekanan: 93501.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1421
+Tekanan: 93502.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1437
+Tekanan: 93494.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1435
+Tekanan: 93493.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1323
+Tekanan: 93497.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1362
+Tekanan: 93495.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+����������������������������������������������������������������itas Cahaya: 1327
+Tekanan: 93497.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1323
+Tekanan: 93500.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1323
+Tekanan: 93496.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1318
+Tekanan: 93499.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1313
+Tekanan: 93499.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1359
+Tekanan: 93492.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+����������������������������������������������������������������itas Cahaya: 1306
+Tekanan: 93500.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node E ===
+Intensitas Cahaya: 1319
+Tekanan: 93495.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1891
+Tekanan: 93496.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1355
+Tekanan: 93491.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1345
+Tekanan: 93499.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1341
+Tekanan: 93493.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1309
+Tekanan: 93499.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1332
+Tekanan: 93493.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1325
+Tekanan: 93497.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1378
+Tekanan: 93495.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 2126
+Tekanan: 93497.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1853
+Tekanan: 93500.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 2182
+Tekanan: 93496.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 2182
+Tekanan: 93499.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1919
+Tekanan: 93500.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1934
+Tekanan: 93498.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal

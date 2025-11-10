@@ -1,0 +1,283 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:1184
+load:0x40078000,len:13260
+load:0x40080400,len:3028
+entry 0x400805e4
+ESP-NOW Receiver dan Sender Siap!
+=== Data dari Node D ===
+Suhu: 27.50 °C
+Kelembapan: 47.70 %
+Air Quality: 264
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 1535
+Tekanan: 93231.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 27.40 °C
+Kelembapan: 47.70 %
+Air Quality: 256
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node E ===
+Intensitas Cahaya: 1637
+Tekanan: 93234.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 27.40 °C
+Kelembapan: 47.80 %
+Air Quality: 258
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node E ===
+Intensitas Cahaya: 1655
+Tekanan: 93224.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 27.50 °C
+Kelembapan: 47.70 %
+Air Quality: 260
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 1678
+Tekanan: 93227.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 27.40 °C
+Kelembapan: 47.80 %
+Air Quality: 272
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 1707
+Tekanan: 93233.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 27.40 °C
+Kelembapan: 47.80 %
+Air Quality: 259
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node E ===
+Intensitas Cahaya: 1744
+Tekanan: 93237.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 27.50 °C
+Kelembapan: 47.80 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node E ===
+Intensitas Cahaya: 1782
+Tekanan: 93236.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 27.60 °C
+Kelembapan: 47.70 %
+Air Quality: 271
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 1811
+Tekanan: 93231.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 27.50 °C
+Kelembapan: 47.70 %
+Air Quality: 256
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 1867
+Tekanan: 93236.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 27.50 °C
+Kelembapan: 47.70 %
+Air Quality: 288
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node E ===
+Intensitas Cahaya: 1905
+Tekanan: 93224.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 27.50 °C
+Kelembapan: 47.50 %
+Air Quality: 265
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node E ===
+Intensitas Cahaya: 1949
+Tekanan: 93234.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 27.60 °C
+Kelembapan: 47.50 %
+Air Quality: 269
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 1985
+Tekanan: 93228.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 27.70 °C
+Kelembapan: 47.40 %
+Air Quality: 259
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 2032
+Tekanan: 93230.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 27.80 °C
+Kelembapan: 47.20 %
+Air Quality: 263
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node E ===
+Intensitas Cahaya: 2085
+Tekanan: 93233.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 27.80 °C
+Kelembapan: 47.00 %
+Air Quality: 260
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node E ===
+Intensitas Cahaya: 2145
+Tekanan: 93228.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 27.70 °C
+Kelembapan: 47.20 %
+Air Quality: 303
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 2178
+Tekanan: 93229.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 27.70 °C
+Kelembapan: 47.30 %
+Air Quality: 262
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 2208
+Tekanan: 93224.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 27.80 °C
+Kelembapan: 47.20 %
+Air Quality: 272
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node E ===
+Intensitas Cahaya: 2241
+Tekanan: 93235.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 27.70 °C
+Kelembapan: 47.20 %
+Air Quality: 254
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node E ===
+Intensitas Cahaya: 1374
+Tekanan: 93226.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1302
+Tekanan: 93232.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1312
+Tekanan: 93227.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal

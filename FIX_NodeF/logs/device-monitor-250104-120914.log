@@ -1,0 +1,1026 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:1184
+load:0x40078000,len:13260
+load:0x40080400,len:3028
+entry 0x400805e4
+Data berhasil dikirim
+====================
+Pressure: 93570.00
+Temperature: 25.30
+Humidity: 51.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93568.00
+Temperature: 25.30
+Humidity: 51.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93564.00
+Temperature: 25.30
+Humidity: 51.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93576.00
+Temperature: 25.30
+Humidity: 51.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93570.00
+Temperature: 25.30
+Humidity: 50.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93567.00
+Temperature: 25.30
+Humidity: 50.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93569.00
+Temperature: 25.30
+Humidity: 50.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93570.00
+Temperature: 25.30
+Humidity: 50.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93570.00
+Temperature: 25.30
+Humidity: 50.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93574.00
+Temperature: 25.40
+Humidity: 49.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93573.00
+Temperature: 25.70
+Humidity: 49.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93575.00
+Temperature: 25.40
+Humidity: 49.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93573.00
+Temperature: 25.50
+Humidity: 49.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93577.00
+Temperature: 25.30
+Humidity: 49.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93577.00
+Temperature: 25.30
+Humidity: 49.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93571.00
+Temperature: 25.30
+Humidity: 49.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93574.00
+Temperature: 25.30
+Humidity: 49.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93579.00
+Temperature: 25.30
+Humidity: 49.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93572.00
+Temperature: 25.80
+Humidity: 49.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93574.00
+Temperature: 25.80
+Humidity: 49.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93576.00
+Temperature: 25.80
+Humidity: 49.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93579.00
+Temperature: 25.80
+Humidity: 49.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93575.00
+Temperature: 25.80
+Humidity: 49.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93573.00
+Temperature: 25.80
+Humidity: 49.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93561.00
+Temperature: 26.20
+Humidity: 49.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93572.00
+Temperature: 26.20
+Humidity: 49.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93561.00
+Temperature: 26.20
+Humidity: 49.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93563.00
+Temperature: 26.20
+Humidity: 49.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93566.00
+Temperature: 26.20
+Humidity: 49.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93568.00
+Temperature: 26.20
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93569.00
+Temperature: 26.20
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93569.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93563.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93569.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93567.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93571.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93561.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93568.00
+Temperature: 25.80
+Humidity: 49.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93565.00
+Temperature: 25.80
+Humidity: 49.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93568.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93567.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93569.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93567.00
+Temperature: 25.80
+Humidity: 49.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93563.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93568.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93561.00
+Temperature: 26.20
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93563.00
+Temperature: 26.20
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93566.00
+Temperature: 26.20
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93560.00
+Temperature: 26.20
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93562.00
+Temperature: 26.20
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93563.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93553.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93561.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93564.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93562.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93557.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93555.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93557.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93564.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93559.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93556.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93556.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93560.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93563.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93562.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93554.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93550.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93549.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93554.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93550.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93553.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93556.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93551.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93554.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93552.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93550.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93553.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93548.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93547.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93554.00
+Temperature: 25.60
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93549.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93546.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93546.00
+Temperature: 25.30
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93546.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93548.00
+Temperature: 25.30
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93556.00
+Temperature: 25.30
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93547.00
+Temperature: 25.30
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93549.00
+Temperature: 25.30
+Humidity: 49.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93543.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93547.00
+Temperature: 25.80
+Humidity: 49.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93543.00
+Temperature: 25.80
+Humidity: 49.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93535.00
+Temperature: 25.80
+Humidity: 49.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93541.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93539.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93536.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93537.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93546.00
+Temperature: 25.80
+Humidity: 49.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93537.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93540.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93536.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93531.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93534.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93535.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93534.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93535.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93537.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93531.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93526.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93526.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93527.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93529.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93531.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93532.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93529.00
+Temperature: 25.80
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93524.00
+Temperature: 25.70
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93528.00
+Temperature: 25.30
+Humidity: 48.00
+====================
+
+Status pengiriman: Berhasil
+Data berhasil dikirim
+====================
+Pressure: 93524.00
+Temperature: 25.30
+Humidity: 48.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93523.00
+Temperature: 25.30
+Humidity: 48.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93519.00
+Temperature: 25.30
+Humidity: 48.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93525.00
+Temperature: 25.30
+Humidity: 48.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93524.00
+Temperature: 25.30
+Humidity: 48.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93527.00
+Temperature: 25.30
+Humidity: 48.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93524.00
+Temperature: 25.30
+Humidity: 48.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93520.00
+Temperature: 25.30
+Humidity: 48.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93521.00
+Temperature: 25.30
+Humidity: 48.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93521.00
+Temperature: 25.30
+Humidity: 48.00
+====================
+
+Status pengiriman: Gagal
+Data berhasil dikirim
+====================
+Pressure: 93521.00
+Temperature: 25.30
+Humidity: 48.00
+====================
+
+Status pengiriman: Gagal

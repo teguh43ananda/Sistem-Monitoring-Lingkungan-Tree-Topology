@@ -1,0 +1,115 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+====================
+Temperature: 26.90
+Humidity: 69.30
+Air Quality: 2813
+====================
+
+Data send status: Fail
+====================
+Temperature: 26.90
+Humidity: 69.80
+Air Quality: 2779
+====================
+
+Data send status: Fail
+====================
+Temperature: 26.90
+Humidity: 69.50
+Air Quality: 2743
+====================
+
+Data send status: Fail
+====================
+Temperature: 27.00
+Humidity: 69.10
+Air Quality: 2706
+====================
+
+Data send status: Fail
+====================
+Temperature: 27.00
+Humidity: 68.30
+Air Quality: 2679
+====================
+
+Data send status: Fail
+====================
+Temperature: 27.00
+Humidity: 67.80
+Air Quality: 2651
+====================
+
+Data send status: Fail
+====================
+Temperature: 27.10
+Humidity: 68.30
+Air Quality: 2626
+====================
+
+Data send status: Fail
+====================
+Temperature: 27.00
+Humidity: 68.20
+Air Quality: 2602
+====================
+
+Data send status: Fail
+====================
+Temperature: 27.10
+Humidity: 67.90
+Air Quality: 2559
+====================
+
+Data send status: Fail
+====================
+Temperature: 27.20
+Humidity: 67.60
+Air Quality: 2540
+====================
+
+Data send status: Fail
+====================
+Temperature: 27.10
+Humidity: 67.50
+Air Quality: 2507
+====================
+
+Data send status: Fail
+====================
+Temperature: 27.10
+Humidity: 67.50
+Air Quality: 2487
+====================
+
+Data send status: Fail
+====================
+Temperature: 27.20
+Humidity: 67.40
+Air Quality: 2468
+====================
+
+Data send status: Fail
+====================
+Temperature: 27.10
+Humidity: 67.60
+Air Quality: 2447
+====================
+
+Data send status: Fail
+====================
+Temperature: 27.20
+Humidity: 67.30
+Air Quality: 2419
+====================
+
+Data send status: Fail

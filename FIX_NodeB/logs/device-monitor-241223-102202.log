@@ -1,0 +1,2447 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+ESP-NOW Receiver dan Sender Siap!
+=== Data dari Node D ===
+Suhu: 28.10 °C
+Kelembapan: 66.50 %
+Air Quality: 366
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.10 °C
+Kelembapan: 66.40 %
+Air Quality: 364
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 66.40 %
+Air Quality: 366
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.10 °C
+Kelembapan: 66.20 %
+Air Quality: 362
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.10 °C
+Kelembapan: 66.10 %
+Air Quality: 355
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 66.00 %
+Air Quality: 338
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 65.90 %
+Air Quality: 350
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 65.90 %
+Air Quality: 343
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 65.90 %
+Air Quality: 341
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 65.50 %
+Air Quality: 340
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 65.50 %
+Air Quality: 341
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 65.70 %
+Air Quality: 341
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 65.70 %
+Air Quality: 341
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 66.20 %
+Air Quality: 332
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 65.60 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 65.60 %
+Air Quality: 333
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 65.50 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 65.50 %
+Air Quality: 328
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 65.60 %
+Air Quality: 329
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 65.80 %
+Air Quality: 327
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 65.50 %
+Air Quality: 330
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.60 °C
+Kelembapan: 65.30 %
+Air Quality: 327
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.60 °C
+Kelembapan: 65.20 %
+Air Quality: 331
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.60 °C
+Kelembapan: 65.10 %
+Air Quality: 333
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.70 °C
+Kelembapan: 64.90 %
+Air Quality: 329
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.60 °C
+Kelembapan: 64.90 %
+Air Quality: 323
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.80 °C
+Kelembapan: 65.00 %
+Air Quality: 333
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.90 °C
+Kelembapan: 64.60 %
+Air Quality: 329
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.80 °C
+Kelembapan: 64.60 %
+Air Quality: 321
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+����������������������������������������������������������������28.90 °C
+Kelembapan: 64.30 %
+Air Quality: 321
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.90 °C
+Kelembapan: 64.40 %
+Air Quality: 323
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.80 °C
+Kelembapan: 64.60 %
+Air Quality: 324
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.90 °C
+Kelembapan: 64.30 %
+Air Quality: 321
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.90 °C
+Kelembapan: 64.50 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Gagal
+����������������������������������������������������������������al
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 29.00 °C
+Kelembapan: 64.10 %
+Air Quality: 323
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 29.00 °C
+Kelembapan: 64.10 %
+Air Quality: 317
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 29.10 °C
+Kelembapan: 64.00 %
+Air Quality: 322
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 29.00 °C
+Kelembapan: 64.10 %
+Air Quality: 322
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 29.00 °C
+Kelembapan: 64.20 %
+Air Quality: 316
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.90 °C
+Kelembapan: 64.40 %
+Air Quality: 319
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.80 °C
+Kelembapan: 65.00 %
+Air Quality: 315
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.80 °C
+Kelembapan: 65.20 %
+Air Quality: 315
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+����������������������������������������������������������������al
+=== Data dari Node D ===
+Suhu: 28.70 °C
+Kelembapan: 65.50 %
+Air Quality: 319
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.70 °C
+Kelembapan: 65.50 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 65.70 %
+Air Quality: 314
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+����������������������������������������������������������������28.50 °C
+Kelembapan: 66.10 %
+Air Quality: 309
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 66.10 %
+Air Quality: 314
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 66.40 %
+Air Quality: 317
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 66.50 %
+Air Quality: 316
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 66.50 %
+Air Quality: 317
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 66.70 %
+Air Quality: 321
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 66.60 %
+Air Quality: 311
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 66.90 %
+Air Quality: 316
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.00 %
+Air Quality: 315
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.10 %
+Air Quality: 316
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.10 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.20 %
+Air Quality: 318
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.00 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.00 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.10 %
+Air Quality: 315
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.10 %
+Air Quality: 316
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.20 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+����������������������������������������������������������������al
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.40 %
+Air Quality: 318
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.30 %
+Air Quality: 318
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+����������������������������������������������������������������28.30 °C
+Kelembapan: 67.20 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.30 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.40 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.70 %
+Air Quality: 323
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.40 %
+Air Quality: 314
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.30 %
+Air Quality: 321
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+����������������������������������������������������������������28.20 °C
+Kelembapan: 67.40 %
+Air Quality: 316
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.30 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.30 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.20 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.10 %
+Air Quality: 314
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 67.10 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 67.40 %
+Air Quality: 315
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.20 %
+Air Quality: 321
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.30 %
+Air Quality: 319
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.40 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.30 %
+Air Quality: 322
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.40 %
+Air Quality: 324
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.50 %
+Air Quality: 318
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.40 %
+Air Quality: 323
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.40 %
+Air Quality: 325
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.50 %
+Air Quality: 316
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.50 %
+Air Quality: 321
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.50 %
+Air Quality: 324
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+����������������������������������������������������������������28.20 °C
+Kelembapan: 67.50 %
+Air Quality: 325
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.50 %
+Air Quality: 326
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.50 %
+Air Quality: 322
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.50 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.50 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.50 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.50 %
+Air Quality: 318
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.50 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.60 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.70 %
+Air Quality: 322
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.60 %
+Air Quality: 322
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.70 %
+Air Quality: 319
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.80 %
+Air Quality: 321
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.70 %
+Air Quality: 320
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.70 %
+Air Quality: 328
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.60 %
+Air Quality: 321
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.70 %
+Air Quality: 321
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.70 %
+Air Quality: 324
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.50 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 67.60 %
+Air Quality: 325
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.40 %
+Air Quality: 326
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.50 %
+Air Quality: 326
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.60 %
+Air Quality: 310
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.80 %
+Air Quality: 326
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 68.00 %
+Air Quality: 326
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.60 %
+Air Quality: 333
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.60 %
+Air Quality: 328
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.70 %
+Air Quality: 325
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.80 %
+Air Quality: 323
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.80 %
+Air Quality: 329
+=======================
+
+Status pengiriman ke Node A: Gagal
+����������������������������������������������������������������al
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 67.80 %
+Air Quality: 326
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 68.00 %
+Air Quality: 331
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.90 %
+Air Quality: 331
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.70 %
+Air Quality: 331
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.60 %
+Air Quality: 322
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.80 %
+Air Quality: 333
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 68.00 %
+Air Quality: 335
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.80 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 67.70 %
+Air Quality: 327
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.80 %
+Air Quality: 328
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.70 %
+Air Quality: 326
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.80 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.80 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.80 %
+Air Quality: 337
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 67.70 %
+Air Quality: 333
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 67.80 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.60 %
+Air Quality: 331
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 67.50 %
+Air Quality: 330
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 67.30 %
+Air Quality: 334
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 67.50 %
+Air Quality: 333
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.30 %
+Air Quality: 335
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.20 %
+Air Quality: 335
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.10 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.60 °C
+Kelembapan: 67.20 %
+Air Quality: 341
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.60 °C
+Kelembapan: 67.20 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.60 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.40 %
+Air Quality: 335
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+����������������������������������������������������������������28.50 °C
+Kelembapan: 67.30 %
+Air Quality: 337
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.20 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+����������������������������������������������������������������28.40 °C
+Kelembapan: 67.40 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 67.50 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.50 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.50 %
+Air Quality: 338
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 67.70 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.70 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 67.80 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.90 %
+Air Quality: 338
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 67.90 %
+Air Quality: 338
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.70 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.80 %
+Air Quality: 342
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 68.00 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.70 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.60 °C
+Kelembapan: 67.80 %
+Air Quality: 337
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 938
+Tekanan: 93493.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.60 °C
+Kelembapan: 67.50 %
+Air Quality: 337
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 916
+Tekanan: 93487.00 hPa
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 909
+Tekanan: 93487.00 hPa
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 919
+Tekanan: 93492.00 hPa
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 918
+Tekanan: 93488.00 hPa
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 925
+Tekanan: 93488.00 hPa
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 907
+Tekanan: 93490.00 hPa
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 900
+Tekanan: 93487.00 hPa
+=======================
+
+����������������������������������������������������������������al
+=== Data dari Node E ===
+Intensitas Cahaya: 917
+Tekanan: 93487.00 hPa
+=======================
+
+=== Data dari Node D ===
+Suhu: 28.60 °C
+Kelembapan: 67.50 %
+Air Quality: 345
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.60 °C
+Kelembapan: 67.20 %
+Air Quality: 346
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 914
+Tekanan: 93491.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 913
+Tekanan: 93485.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.40 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+����������������������������������������������������������������itas Cahaya: 927
+Tekanan: 93483.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.60 °C
+Kelembapan: 67.20 %
+Air Quality: 338
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 923
+Tekanan: 93491.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.70 %
+Air Quality: 338
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 935
+Tekanan: 93489.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.60 %
+Air Quality: 339
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 939
+Tekanan: 93486.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.80 %
+Air Quality: 338
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 939
+Tekanan: 93484.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.60 %
+Air Quality: 342
+=======================
+
+Status pengiriman ke Node A: Gagal
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+ESP-NOW Receiver dan Sender Siap!
+=== Data dari Node E ===
+Intensitas Cahaya: 934
+Tekanan: 93489.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.40 %
+Air Quality: 338
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 935
+Tekanan: 93492.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.60 %
+Air Quality: 338
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 914
+Tekanan: 93488.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.10 %
+Air Quality: 339
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 918
+Tekanan: 93478.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.80 %
+Air Quality: 346
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 917
+Tekanan: 93484.00 hPa
+=======================
+
+Status pengiriman ke Node A: Terkirim
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.20 %
+Air Quality: 346
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 971
+Tekanan: 93484.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.30 %
+Air Quality: 341
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 955
+Tekanan: 93485.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.50 %
+Air Quality: 342
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 956
+Tekanan: 93478.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.60 °C
+Kelembapan: 66.90 %
+Air Quality: 337
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 929
+Tekanan: 93485.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 67.20 %
+Air Quality: 345
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 967
+Tekanan: 93485.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 66.50 %
+Air Quality: 342
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 931
+Tekanan: 93479.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 67.20 %
+Air Quality: 343
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 950
+Tekanan: 93486.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 67.00 %
+Air Quality: 338
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 934
+Tekanan: 93477.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 66.80 %
+Air Quality: 339
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 929
+Tekanan: 93476.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 66.40 %
+Air Quality: 345
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 952
+Tekanan: 93480.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 67.40 %
+Air Quality: 342
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 940
+Tekanan: 93486.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 66.60 %
+Air Quality: 341
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 941
+Tekanan: 93481.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 66.30 %
+Air Quality: 341
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 954
+Tekanan: 93485.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 66.30 %
+Air Quality: 341
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 959
+Tekanan: 93478.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 66.50 %
+Air Quality: 340
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 953
+Tekanan: 93483.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.50 °C
+Kelembapan: 66.60 %
+Air Quality: 347
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 945
+Tekanan: 93478.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 66.30 %
+Air Quality: 341
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 959
+Tekanan: 93477.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 65.80 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 944
+Tekanan: 93478.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 66.00 %
+Air Quality: 342
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 946
+Tekanan: 93478.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 65.90 %
+Air Quality: 336
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 992
+Tekanan: 93486.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 66.20 %
+Air Quality: 345
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 953
+Tekanan: 93474.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 65.70 %
+Air Quality: 346
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 983
+Tekanan: 93474.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 65.70 %
+Air Quality: 337
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1014
+Tekanan: 93476.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.40 °C
+Kelembapan: 65.70 %
+Air Quality: 338
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 928
+Tekanan: 93476.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 65.80 %
+Air Quality: 345
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 926
+Tekanan: 93470.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 66.10 %
+Air Quality: 344
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 939
+Tekanan: 93473.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 66.00 %
+Air Quality: 343
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 961
+Tekanan: 93473.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 66.20 %
+Air Quality: 342
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 946
+Tekanan: 93463.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 65.70 %
+Air Quality: 345
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 977
+Tekanan: 93468.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 65.80 %
+Air Quality: 338
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 962
+Tekanan: 93469.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.10 °C
+Kelembapan: 66.10 %
+Air Quality: 342
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 942
+Tekanan: 93467.00 hPa
+=======================
+
+����������������������������������������������������������������al
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 65.80 %
+Air Quality: 341
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 949
+Tekanan: 93464.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 65.60 %
+Air Quality: 338
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 986
+Tekanan: 93466.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 65.80 %
+Air Quality: 340
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 990
+Tekanan: 93467.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.10 °C
+Kelembapan: 65.90 %
+Air Quality: 341
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1007
+Tekanan: 93480.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 65.70 %
+Air Quality: 343
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 994
+Tekanan: 93467.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.10 °C
+Kelembapan: 65.40 %
+Air Quality: 347
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1022
+Tekanan: 93457.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.10 °C
+Kelembapan: 65.80 %
+Air Quality: 342
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 1006
+Tekanan: 93468.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 65.30 %
+Air Quality: 342
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1008
+Tekanan: 93469.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 65.60 %
+Air Quality: 342
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1023
+Tekanan: 93470.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.10 °C
+Kelembapan: 65.30 %
+Air Quality: 345
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1038
+Tekanan: 93465.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 65.30 %
+Air Quality: 348
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 1008
+Tekanan: 93463.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 65.30 %
+Air Quality: 341
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1008
+Tekanan: 93466.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 65.40 %
+Air Quality: 341
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1063
+Tekanan: 93466.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 64.80 %
+Air Quality: 351
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1057
+Tekanan: 93464.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 65.20 %
+Air Quality: 342
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 1056
+Tekanan: 93468.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 64.60 %
+Air Quality: 343
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1071
+Tekanan: 93461.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 64.50 %
+Air Quality: 342
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1058
+Tekanan: 93464.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 64.70 %
+Air Quality: 349
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1106
+Tekanan: 93461.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 64.60 %
+Air Quality: 342
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 1074
+Tekanan: 93464.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 64.60 %
+Air Quality: 345
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1067
+Tekanan: 93462.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 64.60 %
+Air Quality: 343
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1078
+Tekanan: 93461.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 64.20 %
+Air Quality: 351
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1073
+Tekanan: 93463.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 64.60 %
+Air Quality: 350
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 1068
+Tekanan: 93464.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 64.30 %
+Air Quality: 343
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1078
+Tekanan: 93463.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 64.30 %
+Air Quality: 345
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1072
+Tekanan: 93461.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 63.80 %
+Air Quality: 349
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1090
+Tekanan: 93462.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 64.20 %
+Air Quality: 340
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 1087
+Tekanan: 93457.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.30 °C
+Kelembapan: 64.70 %
+Air Quality: 352
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1088
+Tekanan: 93456.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 64.60 %
+Air Quality: 351
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1122
+Tekanan: 93458.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+����������������������������������������������������������������28.20 °C
+Kelembapan: 63.90 %
+Air Quality: 350
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1227
+Tekanan: 93458.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 64.20 %
+Air Quality: 349
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 1149
+Tekanan: 93464.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.10 °C
+Kelembapan: 64.30 %
+Air Quality: 341
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1130
+Tekanan: 93460.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 64.30 %
+Air Quality: 346
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1153
+Tekanan: 93468.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 63.70 %
+Air Quality: 345
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1139
+Tekanan: 93463.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 63.80 %
+Air Quality: 347
+=======================
+
+=== Data dari Node E ===
+Intensitas Cahaya: 1139
+Tekanan: 93458.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 64.20 %
+Air Quality: 346
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node E ===
+Intensitas Cahaya: 1177
+Tekanan: 93460.00 hPa
+=======================
+
+Status pengiriman ke Node A: Gagal
+=== Data dari Node D ===
+Suhu: 28.20 °C
+Kelembapan: 63.60 %
+Air Quality: 353
+=======================
+
